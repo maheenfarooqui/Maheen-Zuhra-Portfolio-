@@ -5,28 +5,28 @@ export interface Principle {
 
 export const principles: Principle[] = [
   {
-    title: "Problem First",
+    title: "Understand Before Building",
     description:
       "Start by understanding the real user problem before writing a single line of code.",
   },
   {
-    title: "Performance Matters",
-    description: "Fast experiences create better products — speed is a feature, not an extra.",
+    title: "Performance by Default",
+    description: "Every interaction should feel fast, responsive, and intentional. Performance isn't something added later on, it's designed from the beginning.",
   },
   {
-    title: "Simple Interfaces",
+    title: "Clarity Over Complexity",
     description: "Reduce complexity wherever possible, so the product explains itself.",
   },
   {
-    title: "Clean Architecture",
+    title: "Built to Scale",
     description: "Build reusable, maintainable code that a team can move fast on later.",
   },
   {
-    title: "AI With Purpose",
+    title: "AI That Solves Real Problems",
     description: "Use AI only where it genuinely improves the experience, never as a gimmick.",
   },
   {
-    title: "Continuous Learning",
-    description: "Keep refining skills, tools, and workflows as the craft moves forward.",
+    title: "Product Thinking",
+    description: "Every technical decision should support a business goal and improve the user's experience not just demonstrate technical ability.",
   },
 ];

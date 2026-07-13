@@ -29,12 +29,10 @@ export function Approach() {
             <Reveal className="space-y-10 lg:sticky lg:top-32">
               <div>
                 <h3 className="font-heading text-[22px] font-medium leading-[1.2] text-text-primary">
-                  Design Philosophy
+                 Good Design Disappears...
                 </h3>
                 <p className="mt-3 max-w-[46ch] text-[16px] leading-[1.7] text-text-secondary">
-                  Good design disappears. An interface should feel obvious in
-                  hindsight — every screen earns its place by making the next
-                  step clear, not by calling attention to itself.
+                 The best interfaces rarely draw attention to themselves. They quietly guide people toward the next action, reducing friction instead of adding decoration.
                 </p>
               </div>
 
@@ -43,9 +41,7 @@ export function Approach() {
                   Engineering Mindset
                 </h3>
                 <p className="mt-3 max-w-[46ch] text-[16px] leading-[1.7] text-text-secondary">
-                  Code is a product too. It should be easy to read, easy to
-                  change, and boring in the best sense — predictable enough
-                  that the next person can trust it without asking.
+                  Readable code scales better than clever code. I value simplicity, consistency, and systems that other developers can understand without unnecessary complexity.
                 </p>
               </div>
 
@@ -54,9 +50,7 @@ export function Approach() {
                   Approach to Problem Solving
                 </h3>
                 <p className="mt-3 max-w-[46ch] text-[16px] leading-[1.7] text-text-secondary">
-                  Every build starts with the same question: what problem is
-                  this actually solving, and for whom? Tools and frameworks
-                  are chosen after that answer, never before it.
+                  Before choosing a framework or writing code, I try to understand who the product serves, what problem it solves, and what success actually looks like. Technology supports the solution but it shouldn't define it.
                 </p>
               </div>
             </Reveal>
