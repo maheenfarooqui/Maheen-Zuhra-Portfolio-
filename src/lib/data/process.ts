@@ -5,33 +5,33 @@ export interface ProcessStep {
 
 export const processSteps: ProcessStep[] = [
   {
-    title: "Discover",
+    title: "Understand",
     description:
-      "Understand the product, users, and business goals — and define the real problem before making any technical decisions.",
+      "Every project starts by understanding the people it's built for, the goals it needs to achieve, and the problems worth solving.",
   },
   {
-    title: "Plan",
+    title: "Define",
     description:
-      "Create a clear strategy, define the architecture, choose the right technologies, and organize the development workflow.",
+      "Once the problem is clear, I map out the user flow, technical approach, and project structure before writing code.",
   },
   {
     title: "Design",
     description:
-      "Design clean, responsive interfaces that focus on usability, accessibility, and visual consistency.",
+      "Create interfaces that are intuitive, responsive, and visually consistent, with accessibility considered from the beginning.",
   },
   {
     title: "Build",
     description:
-      "Develop reusable components and a scalable, production-ready frontend architecture.",
+      "Develop reusable, maintainable components with a scalable architecture that supports long-term growth.",
   },
   {
-    title: "Optimize",
+    title: "Refine",
     description:
-      "Improve performance, responsiveness, accessibility, SEO, and overall user experience.",
+      "Improve performance, accessibility, and overall experience through testing, iteration, and careful attention to detail.",
   },
   {
-    title: "Launch",
+    title: "Deliver",
     description:
-      "Deploy the application, test thoroughly, and continue improving based on real feedback.",
+      "Deliver a polished product, verify everything works as expected, and continue improving based on real feedback.",
   },
 ];

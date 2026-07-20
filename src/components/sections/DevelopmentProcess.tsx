@@ -35,8 +35,7 @@ export function DevelopmentProcess() {
             How I Build
           </h2>
           <p className="mt-5 max-w-[52ch] text-[16px] leading-[1.6] text-text-secondary lg:text-[18px]">
-            Every successful product starts with understanding the problem —
-            not with writing code. This is the process that gets it there.
+           Good products aren't built by following a checklist. They come from asking the right questions, making thoughtful decisions, and refining every detail from idea to launch.
           </p>
         </Reveal>
 
