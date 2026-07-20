@@ -17,11 +17,10 @@ export function WhyClientsChooseMe() {
       <div className="mx-auto max-w-[1280px] px-6 py-16 lg:px-8 lg:py-24">
         <Reveal className="max-w-[640px]">
           <h2 className="font-heading text-[36px] font-medium leading-[1.1] tracking-[-0.015em] text-text-primary lg:text-[44px]">
-            Why Clients Choose Me
+          What It's Like to Work With Me
           </h2>
           <p className="mt-5 max-w-[52ch] text-[16px] leading-[1.6] text-text-secondary lg:text-[18px]">
-            A successful project depends on communication and thoughtful
-            execution as much as it depends on the code itself.
+            Good products are built through clear communication, thoughtful decisions, and consistent execution. That's the standard I aim to bring to every project.
           </p>
         </Reveal>
 
@@ -29,15 +28,12 @@ export function WhyClientsChooseMe() {
           {/* Left — one large, confident statement */}
           <div className="lg:col-span-5">
             <Reveal className="lg:sticky lg:top-32">
-              <p className="max-w-[20ch] font-heading text-[30px] font-medium leading-[1.25] tracking-[-0.015em] text-text-primary lg:text-[34px]">
-                Great products come from clear communication, careful
-                engineering, and attention to details that never show up in
-                a demo.
+              <p className="max-w-[20ch] font-heading text-[25px] font-medium leading-[1.25] tracking-[-0.015em] text-text-primary lg:text-[34px]">
+                Writing code is only part of the job. Communicating clearly, understanding requirements, meeting expectations, and paying attention to the small details are what turn a project into a successful collaboration.
               </p>
-              <p className="mt-6 max-w-[42ch] text-[16px] leading-[1.7] text-text-secondary">
-                That's the standard behind every project — not a promise,
-                just how the work gets done.
-              </p>
+              {/* <p className="mt-6 max-w-[42ch] text-[25px] leading-[1.7] text-text-secondary">
+               Writing code is only part of the job. Communicating clearly, understanding requirements, meeting expectations, and paying attention to the small details are what turn a project into a successful collaboration.
+              </p> */}
             </Reveal>
           </div>
 

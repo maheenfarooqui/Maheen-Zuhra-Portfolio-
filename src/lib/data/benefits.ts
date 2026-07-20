@@ -6,26 +6,32 @@ export interface Benefit {
 export const benefits: Benefit[] = [
   {
     title: "Clear Communication",
-    description: "Clients stay informed at every stage of development — no surprises.",
+    description:
+      "Stay informed throughout the project with regular updates, clear expectations, and open communication.",
   },
   {
     title: "Performance First",
-    description: "Fast-loading experiences improve usability and business results alike.",
+    description:
+      "Build interfaces that load quickly, feel responsive, and create a better experience for users.",
   },
   {
     title: "Maintainable Code",
-    description: "Scalable solutions that stay easy to update as the product grows.",
+    description:
+      "Write clean, organized code that's easy to understand, extend, and maintain over time.",
   },
   {
     title: "Attention to Detail",
-    description: "Spacing, consistency, accessibility, and polish, checked before anything ships.",
+    description:
+      "Focus on consistency, accessibility, responsiveness, and the small details that improve quality.",
   },
   {
     title: "Reliable Delivery",
-    description: "Timelines are respected without quality being the trade-off.",
+    description:
+      "Respect deadlines by planning carefully and maintaining quality throughout development.",
   },
   {
     title: "Continuous Improvement",
-    description: "Products get refined through testing, feedback, and iteration — not left alone.",
+    description:
+      "Improve products through testing, feedback, and iteration instead of treating launch as the finish line.",
   },
 ];
