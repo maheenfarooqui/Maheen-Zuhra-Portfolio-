@@ -16,7 +16,8 @@ export const projects: Project[] = [
   {
     name: "Pulse",
     slug: "pulse",
-    summary: "An AI support copilot that resolves tickets before a human ever sees them.",
+    summary:
+      "An AI support copilot that resolves tickets before a human ever sees them.",
     problem:
       "Support teams were drowning in repetitive tickets, and response times kept slipping as the product grew.",
     solution:
@@ -32,7 +33,8 @@ export const projects: Project[] = [
   {
     name: "Ledger",
     slug: "ledger",
-    summary: "A financial automation platform that closes the books in hours, not weeks.",
+    summary:
+      "A financial automation platform that closes the books in hours, not weeks.",
     problem:
       "Finance teams were reconciling invoices, receipts, and bank statements by hand across three disconnected tools.",
     solution:
@@ -48,7 +50,8 @@ export const projects: Project[] = [
   {
     name: "Atlas",
     slug: "atlas",
-    summary: "An internal tools builder that turns a spreadsheet into a working app in minutes.",
+    summary:
+      "An internal tools builder that turns a spreadsheet into a working app in minutes.",
     problem:
       "Ops teams needed custom internal tools constantly, but every request meant weeks in the engineering backlog.",
     solution:
@@ -64,7 +67,8 @@ export const projects: Project[] = [
   {
     name: "Nova",
     slug: "nova",
-    summary: "An AI content studio that keeps a brand's voice consistent across every channel.",
+    summary:
+      "An AI content studio that keeps a brand's voice consistent across every channel.",
     problem:
       "A growing marketing team was producing content faster than anyone could keep the tone and messaging consistent.",
     solution:
