@@ -16,11 +16,10 @@ export function BuildingWithAI() {
       <div className="mx-auto max-w-[1280px] px-6 py-16 lg:px-8 lg:py-24">
         <Reveal className="max-w-[640px]">
           <h2 className="font-heading text-[36px] font-medium leading-[1.1] tracking-[-0.015em] text-text-primary lg:text-[44px]">
-            Building with AI
+           Preparing for AI-Native Products
           </h2>
           <p className="mt-5 max-w-[52ch] text-[16px] leading-[1.6] text-text-secondary lg:text-[18px]">
-            AI earns a place in a product only when it improves the
-            experience, simplifies a workflow, or solves a real problem.
+           AI is becoming part of modern digital products. My focus is learning how to integrate it thoughtfully into user experiences—solving real problems instead of adding unnecessary complexity.
           </p>
         </Reveal>
 
@@ -30,23 +29,19 @@ export function BuildingWithAI() {
             <Reveal className="space-y-10 lg:sticky lg:top-32">
               <div>
                 <h3 className="font-heading text-[22px] font-medium leading-[1.2] text-text-primary">
-                  A Tool, Not the Product
+                  AI Should Earn Its Place
                 </h3>
                 <p className="mt-3 max-w-[46ch] text-[16px] leading-[1.7] text-text-secondary">
-                  AI is one more material to build with — never the headline.
-                  It's added where it removes friction for a real user, not
-                  because it's expected or trending.
+                 AI isn't a feature to add for attention—it's a capability to use with purpose. I believe it should only become part of a product when it genuinely improves the experience, reduces friction, or helps users accomplish something more effectively.
                 </p>
               </div>
 
               <div>
                 <h3 className="font-heading text-[22px] font-medium leading-[1.2] text-text-primary">
-                  Value Over Hype
+                 The Product Comes First
                 </h3>
                 <p className="mt-3 max-w-[46ch] text-[16px] leading-[1.7] text-text-secondary">
-                  The question is never "can this use AI," it's "does this
-                  get better with it." If the answer is no, it stays out of
-                  the product.
+                 Every technical decision starts with the same question: does this make the product better for the people using it? If AI doesn't create meaningful value, it doesn't belong in the solution.
                 </p>
               </div>
             </Reveal>
