@@ -98,7 +98,7 @@ export function Hero() {
       </div>
 
       {/* Scroll indicator */}
-      <motion.div
+      {/* <motion.div
         className="absolute bottom-8 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
@@ -112,7 +112,7 @@ export function Hero() {
           strokeWidth={1.5}
           aria-hidden="true"
         />
-      </motion.div>
+      </motion.div> */}
     </section>
   );
 }

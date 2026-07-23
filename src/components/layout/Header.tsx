@@ -35,7 +35,7 @@ export function Header() {
           if (entry.isIntersecting) setActiveId(entry.target.id);
         });
       },
-      { rootMargin: "-45% 0px -50% 0px", threshold: 0 }
+      { rootMargin: "-45% 0px -50% 0px", threshold: 0 },
     );
 
     sections.forEach((section) => observer.observe(section));
@@ -45,7 +45,9 @@ export function Header() {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ease-out ${
-        scrolled ? "border-b border-border bg-bg/70 backdrop-blur-md" : "border-b border-transparent bg-transparent"
+        scrolled
+          ? "border-b border-border bg-bg/70 backdrop-blur-md"
+          : "border-b border-transparent bg-transparent"
       }`}
     >
       <div className="mx-auto flex max-w-[1280px] items-center justify-between px-6 py-5 lg:px-8">
@@ -53,8 +55,11 @@ export function Header() {
           href="/"
           className="font-heading text-[18px] font-medium tracking-[-0.01em] text-text-primary focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-text-primary"
         >
-          MZ
+          M.
+
         </Link>
+  
+
 
         <nav aria-label="Primary" className="hidden items-center gap-8 md:flex">
           {navLinks.map((link) => (
@@ -62,7 +67,9 @@ export function Header() {
               key={link.href}
               href={link.href}
               className={`relative text-[14px] font-medium transition-colors duration-150 ease-out hover:text-text-primary ${
-                activeId === link.sectionId ? "text-text-primary" : "text-text-secondary"
+                activeId === link.sectionId
+                  ? "text-text-primary"
+                  : "text-text-secondary"
               }`}
             >
               {link.label}
