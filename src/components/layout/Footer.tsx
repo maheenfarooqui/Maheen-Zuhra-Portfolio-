@@ -21,7 +21,7 @@ export function Footer() {
 
         {/* Left */}
         <div>
-          <h3 className="font-heading text-[30px] font-medium tracking-[-0.02em] text-text-primary">
+          <h3 className="font-heading text-[25px] font-medium tracking-[-0.02em] text-text-primary">
             Let's keep in touch.
           </h3>
 
@@ -37,7 +37,7 @@ export function Footer() {
         {/* Right */}
         <nav
           aria-label="Footer"
-          className="flex flex-wrap items-center gap-x-10 gap-y-3"
+          className="flex flex-wrap items-center gap-x-10 gap-y-3 mt-10"
         >
           {FOOTER_LINKS.map((link) => (
             <a
