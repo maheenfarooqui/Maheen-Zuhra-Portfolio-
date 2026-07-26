@@ -14,8 +14,8 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    name: "Pulse",
-    slug: "pulse",
+    name: "Bookie",
+    slug: "Bookie",
     summary:
       "An AI support copilot that resolves tickets before a human ever sees them.",
     problem:
