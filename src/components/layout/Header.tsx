@@ -5,6 +5,7 @@ import Link from "next/link";
 import { navLinks } from "@/lib/constants/nav";
 import { Button } from "@/components/shared/Button";
 import { MobileNav } from "@/components/layout/MobileNav";
+import { Logo } from "@/components/layout/Logo";
 
 /**
  * Transparent at the top, blurred with a hairline border once the page
@@ -51,14 +52,34 @@ export function Header() {
       }`}
     >
       <div className="mx-auto flex max-w-[1280px] items-center justify-between px-6 py-5 lg:px-8">
-        <Link
-          href="/"
-          className="font-heading text-[18px] font-medium tracking-[-0.01em] text-text-primary focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-text-primary"
-        >
-          M.
+        {/* <Link
+          href="/" className="group flex items-center gap-3">
+      
+        {/* <Image
+    src="/images/logo.png"
+    alt="Maheen Zuhra Logo"
+    width={90}
+    height={90}
+    priority
+  /><span
+    className="
+      max-w-0
+      overflow-hidden
+      whitespace-nowrap
+      opacity-0
+      transition-all
+      duration-300
+      group-hover:max-w-[180px]
+      group-hover:opacity-100
+    
+    "
+  >
+    Maheen Zuhra
+  </span> */}
 
-        </Link>
-  
+        {/* </Link> */}
+
+    <Logo />
 
 
         <nav aria-label="Primary" className="hidden items-center gap-8 md:flex">
