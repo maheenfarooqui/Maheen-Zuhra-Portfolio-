@@ -10,6 +10,7 @@ export interface Project {
   githubUrl: string;
   image: string;
   alt: string;
+  learning: string[];
 }
 
 export const projects: Project[] = [
@@ -19,26 +20,36 @@ export const projects: Project[] = [
     summary:
       "A voice-first AI book companion that transforms PDFs into interactive conversations using real-time voice AI.",
     problem:
-       "Reading lengthy PDFs can feel passive and time-consuming. Users often want a faster, more natural way to explore, understand, and revisit information.",
+      "Reading lengthy PDFs can feel passive and time-consuming. Users often want a faster, more natural way to explore, understand, and revisit information.",
     solution:
       "Built a full-stack AI application that converts books into interactive voice companions. Users can upload PDFs, choose AI voice personas, ask questions naturally, generate summaries, and view live conversation transcripts through a modern interface.",
 
     result:
       "Demonstrates real-time AI voice interactions, authentication, PDF management, and modern full-stack development using Next.js and AI APIs.",
 
-    tech: ["Next.js 15",
-    "TypeScript",
-    "Tailwind CSS",
-    "shadcn/ui",
-    "Clerk",
-    "MongoDB",
-    "Vapi AI",
-    "ElevenLabs",
-    "OpenAI",],
+    tech: [
+      "Next.js 15",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Clerk",
+      "MongoDB",
+      "Vapi AI",
+      "ElevenLabs",
+      "OpenAI",
+    ],
     liveUrl: "https://bookie-smoky.vercel.app/",
     githubUrl: "https://github.com/maheenfarooqui/Bookie",
     image: "/images/projects/pulse.jpg",
-    alt: "A voice-first AI book companion that transforms PDFs into interactive conversations using real-time voice AI.",
+    alt: "Bookie AI voice companion interface allowing users to talk with PDF books.",
+    learning: [
+      "Working with AI voice APIs",
+      "Authentication with Clerk",
+      "Managing MongoDB data models",
+      "Building production-ready Next.js applications",
+      "Integrating multiple third-party APIs",
+      "Designing AI-first user experiences",
+    ],
   },
   {
     name: "Ledger",
@@ -56,6 +67,14 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/example/ledger",
     image: "/images/projects/ledger.jpg",
     alt: "Ledger financial dashboard shown on a laptop screen",
+    learning: [
+      "Working with AI voice APIs",
+      "Authentication with Clerk",
+      "Managing MongoDB data models",
+      "Building production-ready Next.js applications",
+      "Integrating multiple third-party APIs",
+      "Designing AI-first user experiences",
+    ],
   },
   {
     name: "Atlas",
@@ -73,6 +92,14 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/example/atlas",
     image: "/images/projects/atlas.jpg",
     alt: "Atlas internal tools builder shown on a laptop screen",
+    learning: [
+      "Working with AI voice APIs",
+      "Authentication with Clerk",
+      "Managing MongoDB data models",
+      "Building production-ready Next.js applications",
+      "Integrating multiple third-party APIs",
+      "Designing AI-first user experiences",
+    ],
   },
   {
     name: "Nova",
@@ -90,5 +117,13 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/example/nova",
     image: "/images/projects/nova.jpg",
     alt: "Nova content studio interface shown on a laptop screen",
+    learning: [
+      "Working with AI voice APIs",
+      "Authentication with Clerk",
+      "Managing MongoDB data models",
+      "Building production-ready Next.js applications",
+      "Integrating multiple third-party APIs",
+      "Designing AI-first user experiences",
+    ],
   },
 ];

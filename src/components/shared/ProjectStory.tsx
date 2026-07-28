@@ -93,6 +93,23 @@ export function ProjectStory({ project, index, reversed }: ProjectStoryProps) {
                 {project.result}
               </dd>
             </div>
+            <div className="mt-10">
+  <span className="text-[13px] font-medium uppercase tracking-[0.08em] text-text-tertiary">
+    What I Learned
+  </span>
+
+  <ul className="mt-4 space-y-3">
+    {project.learning.map((item) => (
+      <li
+        key={item}
+        className="flex items-start gap-3 text-[15px] leading-[1.6] text-text-secondary"
+      >
+        <span className="mt-2 h-1.5 w-1.5 rounded-full bg-text-primary" />
+        {item}
+      </li>
+    ))}
+  </ul>
+</div>
           </dl>
 
           <ul className="mt-8 flex flex-wrap gap-2" aria-label={`Technology used in ${project.name}`}>
