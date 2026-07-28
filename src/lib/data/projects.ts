@@ -17,18 +17,28 @@ export const projects: Project[] = [
     name: "Bookie",
     slug: "Bookie",
     summary:
-      "An AI support copilot that resolves tickets before a human ever sees them.",
+      "A voice-first AI book companion that transforms PDFs into interactive conversations using real-time voice AI.",
     problem:
-      "Support teams were drowning in repetitive tickets, and response times kept slipping as the product grew.",
+       "Reading lengthy PDFs can feel passive and time-consuming. Users often want a faster, more natural way to explore, understand, and revisit information.",
     solution:
-      "Pulse reads incoming tickets, pulls context from the knowledge base and past conversations, and drafts a resolution the agent can send in one click — or route automatically for simple cases.",
+      "Built a full-stack AI application that converts books into interactive voice companions. Users can upload PDFs, choose AI voice personas, ask questions naturally, generate summaries, and view live conversation transcripts through a modern interface.",
+
     result:
-      "First response time dropped from 6 hours to under 4 minutes, and the support team now handles triple the ticket volume with the same headcount.",
-    tech: ["Next.js", "TypeScript", "Tailwind", "Supabase", "OpenAI"],
-    liveUrl: "https://example.com/pulse",
-    githubUrl: "https://github.com/example/pulse",
+      "Demonstrates real-time AI voice interactions, authentication, PDF management, and modern full-stack development using Next.js and AI APIs.",
+
+    tech: ["Next.js 15",
+    "TypeScript",
+    "Tailwind CSS",
+    "shadcn/ui",
+    "Clerk",
+    "MongoDB",
+    "Vapi AI",
+    "ElevenLabs",
+    "OpenAI",],
+    liveUrl: "https://bookie-smoky.vercel.app/",
+    githubUrl: "https://github.com/maheenfarooqui/Bookie",
     image: "/images/projects/pulse.jpg",
-    alt: "Pulse support copilot dashboard shown on a laptop screen",
+    alt: "A voice-first AI book companion that transforms PDFs into interactive conversations using real-time voice AI.",
   },
   {
     name: "Ledger",
