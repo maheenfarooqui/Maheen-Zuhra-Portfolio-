@@ -33,12 +33,20 @@ export function ImageReveal({
     hidden: { clipPath: "inset(100% 0% 0% 0%)" },
     visible: { clipPath: "inset(0% 0% 0% 0%)" },
   };
+//   const clip = {
+//   hidden: {
+//     clipPath: "inset(0 0 100% 0)",
+//   },
+//   visible: {
+//     clipPath: "inset(0 0 0 0)",
+//   },
+// };
 
   const triggerProps = scrollTrigger
     ? {
         initial: clip.hidden,
         whileInView: clip.visible,
-        viewport: { once: true, margin: "-10%" },
+        viewport: { once: true},
       }
     : {
         initial: clip.hidden,
@@ -51,7 +59,7 @@ export function ImageReveal({
       {...triggerProps}
       transition={{ duration: duration.reveal, ease, delay }}
     >
-      <Image {...imageProps} className={`object-cover ${imageClassName}`} />
+      <Image {...imageProps} className={`object-cover object-top ${imageClassName}`} />
     </motion.div>
   );
 }

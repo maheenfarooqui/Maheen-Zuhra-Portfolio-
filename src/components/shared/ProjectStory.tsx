@@ -136,10 +136,6 @@
 //     </article>
 //   );
 // }
- 
-
-
-
 
 import Link from "next/link";
 import { ImageReveal } from "@/components/shared/ImageReveal";
@@ -160,7 +156,7 @@ interface ProjectStoryProps {
  */
 export function ProjectStory({ project, index }: ProjectStoryProps) {
   const number = String(index + 1).padStart(2, "0");
-
+  console.log(project.image);
   return (
     <article className="group">
       {/* Large project image, full width */}
@@ -177,7 +173,7 @@ export function ProjectStory({ project, index }: ProjectStoryProps) {
             scrollTrigger
             sizes="90vw"
             containerClassName="aspect-[21/9] w-full rounded-md"
-            imageClassName="grayscale transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+            imageClassName="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
           />
         </div>
         {/* Laptop base */}
@@ -256,7 +252,10 @@ export function ProjectStory({ project, index }: ProjectStoryProps) {
                         key={item}
                         className="flex items-start gap-3 text-[15px] leading-[1.6] text-text-secondary"
                       >
-                        <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-text-primary" />
+                        <span
+                          aria-hidden="true"
+                          className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-text-primary"
+                        />
                         {item}
                       </li>
                     ))}
@@ -269,7 +268,10 @@ export function ProjectStory({ project, index }: ProjectStoryProps) {
                   Technology
                 </dt>
                 <dd className="mt-4">
-                  <ul className="flex flex-wrap gap-2" aria-label={`Technology used in ${project.name}`}>
+                  <ul
+                    className="flex flex-wrap gap-2"
+                    aria-label={`Technology used in ${project.name}`}
+                  >
                     {project.tech.map((tech) => (
                       <li
                         key={tech}
