@@ -40,7 +40,7 @@ export const projects: Project[] = [
     ],
     liveUrl: "https://bookie-smoky.vercel.app/",
     githubUrl: "https://github.com/maheenfarooqui/Bookie",
-    image: "/images/projects/pulse.jpg",
+    image: "/images/projects/bookie.png",
     alt: "Bookie AI voice companion interface allowing users to talk with PDF books.",
     learning: [
       "Working with AI voice APIs",
