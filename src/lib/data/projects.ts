@@ -51,31 +51,46 @@ export const projects: Project[] = [
       "Designing AI-first user experiences",
     ],
   },
-  {
-    name: "Ledger",
-    slug: "ledger",
-    summary:
-      "A financial automation platform that closes the books in hours, not weeks.",
-    problem:
-      "Finance teams were reconciling invoices, receipts, and bank statements by hand across three disconnected tools.",
-    solution:
-      "Ledger ingests every source automatically, matches transactions with a rules engine backed by a language model for edge cases, and flags only what genuinely needs a human decision.",
-    result:
-      "Month-end close time fell from twelve days to under two, with a fully auditable trail for every automated match.",
-    tech: ["Next.js", "TypeScript", "PostgreSQL", "Stripe", "OpenAI"],
-    liveUrl: "https://example.com/ledger",
-    githubUrl: "https://github.com/example/ledger",
-    image: "/images/projects/ledger.jpg",
-    alt: "Ledger financial dashboard shown on a laptop screen",
-    learning: [
-      "Working with AI voice APIs",
-      "Authentication with Clerk",
-      "Managing MongoDB data models",
-      "Building production-ready Next.js applications",
-      "Integrating multiple third-party APIs",
-      "Designing AI-first user experiences",
-    ],
-  },
+ {
+  name: "Siddiqui Consultant",
+  slug: "Siddiqui Consultant",
+
+  summary:
+    "A modern consultancy website redesigned to replace an outdated static site with a faster, mobile-friendly experience focused on trust, branding, and direct client conversions.",
+
+  problem:
+    "The previous website was built with basic HTML and CSS, had inconsistent branding, limited responsiveness, and made it difficult for potential clients to contact the business quickly.",
+
+  solution:
+    "Rebuilt the website using React, Vite, and Tailwind CSS with a modern UI, improved branding, responsive layouts, and one-click Call and WhatsApp actions to help visitors connect instantly without filling lengthy forms.",
+
+  result:
+    "Delivered a faster and more professional website with a stronger visual identity, improved mobile usability, and simplified customer communication through direct contact options.",
+
+  tech: [
+    "React",
+    "Vite",
+    "Tailwind CSS",
+    "JavaScript",
+    "Lucide React"
+  ],
+
+  liveUrl: "https://siddiquiconsultant.netlify.app/",
+  githubUrl: "https://github.com/maheenfarooqui/Siidiqui-Consultant",
+
+  image: "/images/projects/siddiquiconsultant.png",
+
+  alt: "Siddiqui Consultant website homepage displayed on a laptop.",
+
+  learning: [
+    "Planning a website redesign around real business goals instead of only visuals.",
+    "Building responsive layouts that work consistently across devices.",
+    "Creating a stronger visual identity through typography, spacing, and branding.",
+    "Improving user conversion with clear Call-to-Action buttons like Call and WhatsApp.",
+    "Structuring reusable React components for easier maintenance and future updates.",
+    "Optimizing performance with React, Vite, and Tailwind CSS."
+  ],
+},
   {
     name: "Atlas",
     slug: "atlas",
