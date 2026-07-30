@@ -37,7 +37,7 @@ export function Contact() {
     <section
       id="contact"
       aria-label="Contact"
-      className="flex min-h-[90vh] w-full flex-col justify-center bg-bg py-20 lg:py-28"
+      className="flex min-h-[90vh] w-full flex-col justify-center bg-transparent py-20 lg:py-28"
     >
       <div className="mx-auto w-full max-w-[1280px] px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-8 items-start">

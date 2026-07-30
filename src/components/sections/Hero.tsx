@@ -30,7 +30,7 @@ export function Hero() {
   return (
     <section
       aria-label="Introduction"
-      className="relative flex h-screen w-full flex-col items-center justify-center overflow-hidden bg-bg"
+      className="relative flex h-screen w-full flex-col items-center justify-center overflow-hidden bg-transparent"
     >
       <BackgroundWords />
 

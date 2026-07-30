@@ -12,7 +12,7 @@ import { principles } from "@/lib/data/principles";
  */
 export function Approach() {
   return (
-    <section id="approach" aria-label="How I think" className="w-full bg-bg">
+    <section id="approach" aria-label="How I think" className="w-full bg-transparent">
       <div className="mx-auto max-w-[1280px] px-6 py-16 lg:px-8 lg:py-24">
         <Reveal className="max-w-[640px]">
           <h2 className="font-heading text-[36px] font-medium leading-[1.1] tracking-[-0.015em] text-text-primary lg:text-[44px]">

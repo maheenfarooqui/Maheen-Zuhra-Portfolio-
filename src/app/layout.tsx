@@ -5,6 +5,7 @@ import { LenisProvider } from "@/components/providers/LenisProvider";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { PersonJsonLd } from "@/components/seo/PersonJsonLd";
+import { BackgroundEffects} from "@/components/shared/BackgroundEffects";
 // @ts-ignore
 import "./globals.css";
 
@@ -41,6 +42,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="bg-bg font-body text-text-primary antialiased">
         <PersonJsonLd />
         <LenisProvider>
+          <BackgroundEffects />
           <Header />
           {children}
           <Footer />
