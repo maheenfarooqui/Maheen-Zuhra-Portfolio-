@@ -34,7 +34,7 @@ export function Hero() {
     >
       <BackgroundWords />
 
-      <div className="relative z-10 mx-auto flex w-full max-w-[900px] flex-col items-center px-6 text-center">
+      <div className="relative z-10 mx-auto flex w-full max-w-[900px] flex-col items-center px-6 text-center mt-10">
         <FadeIn delay={0}>
           <span className="text-[13px] font-medium uppercase tracking-[0.08em] text-text-tertiary">
             AI-First Frontend Engineer

@@ -136,8 +136,6 @@
 //     </article>
 //   );
 // }
-
-import Link from "next/link";
 import { ImageReveal } from "@/components/shared/ImageReveal";
 import { Reveal } from "@/components/shared/Reveal";
 import { Button } from "@/components/shared/Button";
@@ -160,11 +158,9 @@ export function ProjectStory({ project, index }: ProjectStoryProps) {
   return (
     <article className="group">
       {/* Large project image, full width */}
-      <Link
-        href={`/work/${project.slug}`}
-        className="relative block focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-text-primary"
-        aria-label={`View ${project.name} case study`}
-      >
+       <div className="relative block">
+      
+      
         <div className="overflow-hidden rounded-t-xl border border-border-strong bg-bg-elevated p-2 transition-colors duration-300 group-hover:border-text-tertiary lg:p-3">
           <ImageReveal
             src={project.image}
@@ -179,7 +175,7 @@ export function ProjectStory({ project, index }: ProjectStoryProps) {
         {/* Laptop base */}
         <div className="mx-auto h-2.5 w-[94%] rounded-b-xl border-x border-b border-border-strong bg-bg-elevated" />
         <div className="mx-auto h-1 w-[36%] rounded-b-md bg-border-strong" />
-      </Link>
+      </div>
 
       {/* Identity (sticky left) + details (scrolling right) */}
       <div className="mt-10 grid grid-cols-1 gap-10 lg:mt-12 lg:grid-cols-12 lg:gap-8">
@@ -190,12 +186,9 @@ export function ProjectStory({ project, index }: ProjectStoryProps) {
             </span>
 
             <h3 className="mt-4 font-heading text-[28px] font-medium leading-[1.15] tracking-[-0.01em] text-text-primary transition-transform duration-300 ease-out group-hover:translate-x-1 lg:text-[32px]">
-              <Link
-                href={`/work/${project.slug}`}
-                className="focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-text-primary"
-              >
+             
                 {project.name}
-              </Link>
+              
             </h3>
 
             <p className="mt-3 max-w-[42ch] text-[16px] leading-[1.6] text-text-secondary">

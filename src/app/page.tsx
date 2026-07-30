@@ -5,7 +5,6 @@ import { Approach } from "@/components/sections/Approach";
 import { DevelopmentProcess } from "@/components/sections/DevelopmentProcess";
 import { BuildingWithAI } from "@/components/sections/BuildingWithAI";
 import { WhyClientsChooseMe } from "@/components/sections/WhyClientsChooseMe";
-import { ProofOfWork } from "@/components/sections/ProofOfWork";
 import { Contact } from "@/components/sections/Contact";
 import { site } from "@/lib/constants/site";
 
@@ -29,7 +28,6 @@ export default function HomePage() {
       <DevelopmentProcess />
       <BuildingWithAI />
       <WhyClientsChooseMe />
-      <ProofOfWork />
       <Contact />
     </main>
   );
