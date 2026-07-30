@@ -51,6 +51,87 @@ export const projects: Project[] = [
       "Designing AI-first user experiences",
     ],
   },
+{
+  name: "Bite Reserve",
+  slug: "Bite Reserve",
+
+  summary:
+    "A full-stack restaurant management platform that lets customers order food, reserve tables, and track their orders while providing administrators with a real-time dashboard to manage operations.",
+
+  problem:
+    "The restaurant needed a modern online ordering system that simplified table reservations and order management. Manual communication made it difficult to track orders and update customers efficiently.",
+
+  solution:
+    "Built a responsive web application using React and Firebase with customer ordering, table reservation, and a real-time admin dashboard where staff can manage and update order statuses from Pending to Preparing to Completed.",
+
+  result:
+    "Delivered a streamlined digital ordering experience with real-time data synchronization, simplified restaurant management, and a faster workflow for both customers and administrators.",
+
+  tech: [
+    "React",
+    "Vite",
+    "Tailwind CSS",
+    "Firebase",
+    "Lucide React"
+  ],
+
+  liveUrl: "https://bitereserve.netlify.app/",
+  githubUrl: "https://github.com/maheenfarooqui/Bite-Reserve",
+
+  image: "/images/projects/bitereserve.png",
+
+  alt: "Bite Reserve restaurant management dashboard displayed on a laptop.",
+
+  learning: [
+    "Designing and building a complete CRUD application with Firebase.",
+    "Managing real-time restaurant data using Firestore.",
+    "Implementing role-based features for customers and administrators.",
+    "Building order lifecycle management from Pending to Preparing to Completed.",
+    "Creating reusable React components for scalable development.",
+    "Designing responsive interfaces focused on usability across devices."
+  ],
+},
+{
+  name: "Nex Mart",
+  slug: "Nex Mart",
+
+  summary:
+    "A marketplace MVP where users can buy products, create seller accounts, and manage listings through a simple, responsive interface.",
+
+  problem:
+    "Small sellers often rely on social media to sell products, making it difficult to organize listings, manage inventory, and provide buyers with a structured shopping experience.",
+
+  solution:
+    "Built a marketplace where users can browse products, register as sellers, upload product images, and manage listings using Firebase for authentication and real-time data storage.",
+
+  result:
+    "Delivered a functional marketplace MVP demonstrating user authentication, product management, image uploads, and an end-to-end buying and selling workflow.",
+
+  tech: [
+    "React",
+    "Vite",
+    "Tailwind CSS",
+    "Firebase",
+    "Lucide React"
+  ],
+
+  liveUrl: "https://nextgenmart.netlify.app/",
+
+  githubUrl: "https://github.com/maheenfarooqui/nexmart",
+
+  image: "/images/projects/nexmart.png",
+
+  alt: "Nex Mart marketplace homepage displayed on a laptop screen",
+
+  learning: [
+    "Implementing Firebase Authentication",
+    "Building CRUD operations with Firestore",
+    "Uploading and managing product images",
+    "Designing buyer and seller workflows",
+    "Managing application state across multiple pages",
+    "Building a complete marketplace MVP with React"
+  ],
+},
  {
   name: "Siddiqui Consultant",
   slug: "Siddiqui Consultant",
@@ -91,54 +172,4 @@ export const projects: Project[] = [
     "Optimizing performance with React, Vite, and Tailwind CSS."
   ],
 },
-  {
-    name: "Atlas",
-    slug: "atlas",
-    summary:
-      "An internal tools builder that turns a spreadsheet into a working app in minutes.",
-    problem:
-      "Ops teams needed custom internal tools constantly, but every request meant weeks in the engineering backlog.",
-    solution:
-      "Atlas connects directly to existing databases and spreadsheets, then generates a fully editable interface — tables, forms, and approval flows — that non-engineers can adjust themselves.",
-    result:
-      "Internal tool requests that used to take three weeks now ship the same afternoon, freeing engineering to focus on the core product.",
-    tech: ["React", "TypeScript", "Tailwind", "Supabase"],
-    liveUrl: "https://example.com/atlas",
-    githubUrl: "https://github.com/example/atlas",
-    image: "/images/projects/atlas.jpg",
-    alt: "Atlas internal tools builder shown on a laptop screen",
-    learning: [
-      "Working with AI voice APIs",
-      "Authentication with Clerk",
-      "Managing MongoDB data models",
-      "Building production-ready Next.js applications",
-      "Integrating multiple third-party APIs",
-      "Designing AI-first user experiences",
-    ],
-  },
-  {
-    name: "Nova",
-    slug: "nova",
-    summary:
-      "An AI content studio that keeps a brand's voice consistent across every channel.",
-    problem:
-      "A growing marketing team was producing content faster than anyone could keep the tone and messaging consistent.",
-    solution:
-      "Nova is trained on a brand's existing copy and guidelines, then drafts on-brand posts, emails, and ad variants that a writer can refine instead of starting from a blank page.",
-    result:
-      "Content output tripled while brand review cycles shortened, since drafts now arrive close to final on the first pass.",
-    tech: ["Next.js", "TypeScript", "Tailwind", "OpenAI"],
-    liveUrl: "https://example.com/nova",
-    githubUrl: "https://github.com/example/nova",
-    image: "/images/projects/nova.jpg",
-    alt: "Nova content studio interface shown on a laptop screen",
-    learning: [
-      "Working with AI voice APIs",
-      "Authentication with Clerk",
-      "Managing MongoDB data models",
-      "Building production-ready Next.js applications",
-      "Integrating multiple third-party APIs",
-      "Designing AI-first user experiences",
-    ],
-  },
 ];
