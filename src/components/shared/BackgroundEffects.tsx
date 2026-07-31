@@ -54,6 +54,9 @@ import { motion } from "framer-motion";
     ease: "easeInOut",
   }}
 />
+
+
+
       {/* Particles */}
  <div className="absolute inset-0 bg-bg" />
 
@@ -69,16 +72,18 @@ import { motion } from "framer-motion";
             opacity: 0.3,
             filter: "blur(0.5px)",
           }}
-          animate={{
-            y: [-10, 10, -10],
-            opacity: [0.15, 0.5, 0.15],
-          }}
-          transition={{
-            duration: particle.duration,
-            repeat: Infinity,
-            ease: "easeInOut",
-            delay: particle.delay,
-          }}
+        animate={{
+  x: [0, -8, 6, 0],
+  y: [0, -12, 10, 0],
+  opacity: [0.15, 0.45, 0.2, 0.15],
+  scale: [1, 1.2, 0.9, 1],
+}}
+         transition={{
+  duration: particle.duration,
+  repeat: Infinity,
+  ease: "easeInOut",
+  delay: particle.delay,
+}}
         />
       ))}
     
@@ -115,12 +120,16 @@ import { motion } from "framer-motion";
       {/* Noise */}
       <div className="absolute inset-0">
         {/* Phase 4 */}
+        <div
+  className="absolute inset-0 opacity-[0.03] bg-repeat mix-blend-soft-light"
+  style={{
+    backgroundImage: "url('/images/noise.png')",
+  }}
+/>
       </div>
 
       {/* Shooting Star */}
-      <div className="absolute inset-0">
-        {/* Phase 5 */}
-      </div>
+    
     </div>
   );
 }

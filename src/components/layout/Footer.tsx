@@ -11,7 +11,7 @@ const FOOTER_LINKS = [
 ];
 export function Footer() {
   return (
-    <footer className="border-t border-border bg-bg">
+    <footer className="border-t border-border bg-transparent">
   <div className="mx-auto max-w-[1280px] px-6 py-20 lg:px-8">
 
     <Reveal>
