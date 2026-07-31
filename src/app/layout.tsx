@@ -43,9 +43,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <PersonJsonLd />
         <LenisProvider>
           <BackgroundEffects />
+          <div className="relative z-10">
           <Header />
           {children}
           <Footer />
+          </div>
         </LenisProvider>
       </body>
     </html>
