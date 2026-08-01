@@ -19,7 +19,7 @@ export function Approach() {
             Building Philosophy
           </h2>
           <p className="mt-5 max-w-[52ch] text-[16px] leading-[1.6] text-text-secondary lg:text-[18px]">
-            The best products don't begin with code. They begin with clarity. I focus on understanding the problem, simplifying decisions, and building solutions that people can actually use.
+            The best products don&apos;t begin with code. They begin with clarity. I focus on understanding the problem, simplifying decisions, and building solutions that people can actually use.
           </p>
         </Reveal>
 
@@ -50,7 +50,7 @@ export function Approach() {
                   Approach to Problem Solving
                 </h3>
                 <p className="mt-3 max-w-[46ch] text-[16px] leading-[1.7] text-text-secondary">
-                  Before choosing a framework or writing code, I try to understand who the product serves, what problem it solves, and what success actually looks like. Technology supports the solution but it shouldn't define it.
+                  Before choosing a framework or writing code, I try to understand who the product serves, what problem it solves, and what success actually looks like. Technology supports the solution but it shouldn&apos;t define it.
                 </p>
               </div>
             </Reveal>
