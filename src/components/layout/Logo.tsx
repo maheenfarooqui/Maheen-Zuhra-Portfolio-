@@ -126,7 +126,7 @@ export function Logo() {
                 duration: 0.32,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="absolute left-0 whitespace-nowrap font-heading text-[20px] font-medium tracking-[-0.02em] text-text-primary"
+              className="absolute left-0 whitespace-nowrap font-heading text-[18px] font-medium tracking-[-0.02em] text-text-primary"
             >
               Maheen Zuhra
             </motion.span>
@@ -155,8 +155,8 @@ export function Logo() {
           <Image
             src="/images/logo.png"
             alt="Maheen Zuhra"
-            width={150}
-            height={80}
+            width={122}
+            height={33}
             priority
           />
         </motion.div>
