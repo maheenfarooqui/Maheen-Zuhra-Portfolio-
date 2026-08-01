@@ -5,9 +5,9 @@ import { LenisProvider } from "@/components/providers/LenisProvider";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { PersonJsonLd } from "@/components/seo/PersonJsonLd";
-import { BackgroundEffects} from "@/components/shared/BackgroundEffects";
+import { BackgroundEffects } from "@/components/shared/BackgroundEffects";
 import { Cursor } from "@/components/shared/Cursor";
-// @ts-ignore
+// @ts-expect-error
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -23,7 +23,9 @@ export const metadata: Metadata = {
     url: site.url,
     siteName: site.name,
     type: "website",
-    images: [{ url: "/og/default.jpg", width: 1200, height: 630, alt: site.title }],
+    images: [
+      { url: "/og/default.jpg", width: 1200, height: 630, alt: site.title },
+    ],
   },
   twitter: {
     card: "summary_large_image",
@@ -37,7 +39,11 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
     <html lang="en" className={`${spaceGrotesk.variable} ${inter.variable}`}>
       <body className="bg-bg font-body text-text-primary antialiased">
@@ -46,9 +52,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <BackgroundEffects />
           <Cursor />
           <div className="relative z-10">
-          <Header />
-          {children}
-          <Footer />
+            <Header />
+            {children}
+            <Footer />
           </div>
         </LenisProvider>
       </body>
