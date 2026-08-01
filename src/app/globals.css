@@ -16,6 +16,7 @@ body {
   font-family: var(--font-body), sans-serif;
 }
 
+
 /* Hide the scrollbar completely — Lenis still drives real scrolling. */
 html {
   scrollbar-width: none;
@@ -30,5 +31,10 @@ html::-webkit-scrollbar {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+}
+@media (pointer: fine) {
+  * {
+    cursor: none !important;
   }
 }

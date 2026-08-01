@@ -6,6 +6,7 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { PersonJsonLd } from "@/components/seo/PersonJsonLd";
 import { BackgroundEffects} from "@/components/shared/BackgroundEffects";
+import { Cursor } from "@/components/shared/Cursor";
 // @ts-ignore
 import "./globals.css";
 
@@ -43,6 +44,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <PersonJsonLd />
         <LenisProvider>
           <BackgroundEffects />
+          <Cursor />
           <div className="relative z-10">
           <Header />
           {children}

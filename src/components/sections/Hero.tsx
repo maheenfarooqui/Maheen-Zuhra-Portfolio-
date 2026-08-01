@@ -90,7 +90,7 @@ export function Hero() {
             <Button href="#work" variant="primary">
               View Selected Work
             </Button>
-            <Button href="/resume.pdf" variant="secondary" external>
+            <Button href="/resume.pdf" variant="secondary" external data-cursor="button">
               Download Resume
             </Button>
           </div>
