@@ -16,7 +16,7 @@ import { motion } from "framer-motion";
       })),
     []
   );
-  console.log("hellow");
+  
 
   return (
     <div

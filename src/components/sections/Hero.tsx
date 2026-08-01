@@ -1,13 +1,9 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { ArrowDown } from "lucide-react";
 import { RevealText } from "@/components/shared/RevealText";
 import { FadeIn } from "@/components/shared/FadeIn";
-import { ImageReveal } from "@/components/shared/ImageReveal";
 import { BackgroundWords } from "@/components/shared/BackgroundWords";
 import { Button } from "@/components/shared/Button";
-import { ease, duration } from "@/lib/motion/variants";
 
 /**
  * Hero — redesigned per the "editorial magazine cover" brief.
@@ -49,26 +45,6 @@ export function Hero() {
               delay={0.2}
               className="font-heading text-[52px] font-medium leading-[0.95] tracking-[-0.02em] text-text-primary sm:text-[80px] lg:text-[100px]"
             />
-{/* 
-            <FadeIn delay={0.6} y={12} className="my-3 sm:my-4 lg:my-5">
-              <ImageReveal
-                src="/images/portrait.jpg"
-                alt="Portrait of Maheen Zuhra"
-                fill
-                priority
-                sizes="220px"
-                containerClassName="h-[180px] w-[180px] rounded-lg border border-text-primary sm:h-[200px] sm:w-[200px] lg:h-[220px] lg:w-[220px]"
-                imageClassName="grayscale"
-                delay={0.6}
-              />
-            </FadeIn>
-
-            <RevealText
-              as="span"
-              lines={["ZUHRA"]}
-              delay={0.35}
-              className="font-heading text-[52px] font-medium leading-[0.95] tracking-[-0.02em] text-text-primary sm:text-[80px] lg:text-[130px]"
-            /> */}
           </h1>
         </div>
 
@@ -80,8 +56,8 @@ export function Hero() {
 
         <FadeIn delay={0.95}>
           <p className="mt-5 max-w-[48ch] text-[16px] leading-[1.7] text-text-secondary">
-            Fast, accessible products shaped by AI where it earns its place
-            from first prototype to production.
+            Fast, accessible products shaped by AI where it earns its place from
+            first prototype to production.
           </p>
         </FadeIn>
 
@@ -90,29 +66,17 @@ export function Hero() {
             <Button href="#work" variant="primary">
               View Selected Work
             </Button>
-            <Button href="/resume.pdf" variant="secondary" external data-cursor="button">
+            <Button
+              href="/resume.pdf"
+              variant="secondary"
+              external
+              data-cursor="button"
+            >
               Download Resume
             </Button>
           </div>
         </FadeIn>
       </div>
-
-      {/* Scroll indicator */}
-      {/* <motion.div
-        className="absolute bottom-8 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: duration.base, ease, delay: 1.4 }}
-      >
-        <span className="text-[13px] uppercase tracking-[0.08em] text-text-tertiary">
-          Scroll
-        </span>
-        <ArrowDown
-          className="h-4 w-4 text-text-tertiary"
-          strokeWidth={1.5}
-          aria-hidden="true"
-        />
-      </motion.div> */}
     </section>
   );
 }

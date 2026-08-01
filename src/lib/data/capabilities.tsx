@@ -3,9 +3,6 @@ import {
   MessageCircle,
   Search,
   Users,
-  Workflow,
-  FileText,
-  SlidersHorizontal,
 } from "lucide-react";
 
 export interface Capability {
@@ -30,19 +27,5 @@ export const capabilities: Capability[] = [
     description: "As AI becomes a standard part of digital products, I'm preparing to build interfaces that are ready for that future.",
     icon: Users,
   },
-  // {
-  //   title: "Workflow Automation",
-  //   description: "Reduce repetitive tasks through automated, AI-powered workflows.",
-  //   icon: Workflow,
-  // },
-  // {
-  //   title: "Content Assistance",
-  //   description: "Generate summaries, suggestions, and structured information for users.",
-  //   icon: FileText,
-  // },
-  // {
-  //   title: "Prompt Engineering",
-  //   description: "Design effective prompts that improve responses and overall product quality.",
-  //   icon: SlidersHorizontal,
-  // },
+
 ];

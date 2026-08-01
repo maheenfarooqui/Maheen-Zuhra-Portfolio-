@@ -7,8 +7,7 @@ import { Footer } from "@/components/layout/Footer";
 import { PersonJsonLd } from "@/components/seo/PersonJsonLd";
 import { BackgroundEffects } from "@/components/shared/BackgroundEffects";
 import { Cursor } from "@/components/shared/Cursor";
-// @ts-expect-error
-import "./globals.css";
+ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),

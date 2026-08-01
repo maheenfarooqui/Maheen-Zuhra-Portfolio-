@@ -5,7 +5,6 @@ import { ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/shared/Reveal";
 import { Button } from "@/components/shared/Button";
 import { site } from "@/lib/constants/site";
-import { ease, duration } from "@/lib/motion/variants";
 
 const EMAIL_BENEFITS = [
   "Job Opportunities",
@@ -45,12 +44,12 @@ export function Contact() {
           <div className="lg:col-span-5">
             <Reveal className="max-w-[640px] lg:sticky lg:top-32">
               <h2 className="font-heading text-[36px] font-medium leading-[1.1] tracking-[-0.015em] text-text-primary lg:text-[44px]">
-                Let's Build Something Together
+                Let is Build Something Together
               </h2>
 
               <p className="mt-5 max-w-[52ch] text-[16px] leading-[1.6] text-text-secondary lg:text-[18px]">
-                Whether you're hiring for a frontend role, planning a new
-                product, or looking for someone to bring an idea to life, I'd
+                Whether you are hiring for a frontend role, planning a new
+                product, or looking for someone to bring an idea to life, I have
                 love to hear from you. The easiest way to get in touch is
                 through email or WhatsApp.
               </p>

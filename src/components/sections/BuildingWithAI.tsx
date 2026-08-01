@@ -32,7 +32,7 @@ export function BuildingWithAI() {
                   AI Should Earn Its Place
                 </h3>
                 <p className="mt-3 max-w-[46ch] text-[16px] leading-[1.7] text-text-secondary">
-                 AI isn't a feature to add for attention—it's a capability to use with purpose. I believe it should only become part of a product when it genuinely improves the experience, reduces friction, or helps users accomplish something more effectively.
+                 AI is not a feature to add for attention—it is a capability to use with purpose. I believe it should only become part of a product when it genuinely improves the experience, reduces friction, or helps users accomplish something more effectively.
                 </p>
               </div>
 
@@ -41,7 +41,7 @@ export function BuildingWithAI() {
                  The Product Comes First
                 </h3>
                 <p className="mt-3 max-w-[46ch] text-[16px] leading-[1.7] text-text-secondary">
-                 Every technical decision starts with the same question: does this make the product better for the people using it? If AI doesn't create meaningful value, it doesn't belong in the solution.
+                 Every technical decision starts with the same question: does this make the product better for the people using it? If AI does not create meaningful value, it does not belong in the solution.
                 </p>
               </div>
             </Reveal>

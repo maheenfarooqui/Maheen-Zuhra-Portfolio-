@@ -35,7 +35,7 @@ export function DevelopmentProcess() {
             How I Build
           </h2>
           <p className="mt-5 max-w-[52ch] text-[16px] leading-[1.6] text-text-secondary lg:text-[18px]">
-           Good products aren't built by following a checklist. They come from asking the right questions, making thoughtful decisions, and refining every detail from idea to launch.
+           Good products are not built by following a checklist. They come from asking the right questions, making thoughtful decisions, and refining every detail from idea to launch.
           </p>
         </Reveal>
 

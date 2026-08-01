@@ -59,7 +59,7 @@ export function ImageReveal({
       {...triggerProps}
       transition={{ duration: duration.reveal, ease, delay }}
     >
-      <Image {...imageProps} className={`object-cover object-top ${imageClassName}`} />
+      <Image {...imageProps}  alt={imageProps.alt ?? ""} className={`object-cover object-top ${imageClassName}`} />
     </motion.div>
   );
 }
