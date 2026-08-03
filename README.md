@@ -1,17 +1,89 @@
-# Maheen Zuhra — Portfolio
 
-A premium, editorial personal-brand site built with Next.js App Router, TypeScript, Tailwind CSS, Framer Motion, and Lenis smooth scrolling.
+<p align="center">
+  <img src="./public/images/logo.png" alt="Maheen Zuhra Logo" width="120" />
+</p>
 
-## Getting started
+<h1 align="center">Maheen Zuhra</h1>
+
+<p align="center">
+  Frontend Developer
+</p>
+
+<p align="center">
+  <a href="https://maheen-zuhra-portfolio.vercel.app/">Portfolio</a> •
+  <a href="https://www.linkedin.com/in/maheen-zuhra/">LinkedIn</a>
+</p>
+
+# Maheen Zuhra — Frontend Developer Portfolio
+
+A modern portfolio built to showcase my frontend development work, projects, and approach to building responsive web experiences.
+
+## Live Demo
+
+🔗https://maheen-zuhra-portfolio.vercel.app/
+
+## Overview
+
+This portfolio highlights my work as a Frontend Developer with a focus on clean UI, responsive layouts, performance, and user experience.
+
+The design follows a minimal black-and-white editorial style while keeping interactions smooth and accessible.
+
+## Features
+
+- Responsive design
+- Modern UI animations with Framer Motion
+- Smooth scrolling with Lenis
+- Custom cursor
+- Animated background effects
+- Project showcase
+- Resume download
+- Contact section
+- SEO metadata
+- Fully optimized for production
+
+## Tech Stack
+
+- Next.js 15
+- React 19
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Lenis
+- Lucide React
+
+## Projects
+
+- Bookie
+- Siddiqui Consultant
+- Bite Reserve
+
+## Getting Started
+
+Clone the repository
+
+```bash
+git clone https://github.com/yourusername/portfolio.git
+```
+
+Install dependencies
 
 ```bash
 npm install
+```
+
+Run development server
+
+```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Build for production
 
-## Project structure
+```bash
+npm run build
+```
+
+## Folder Structure
 
 ```
 src/
@@ -28,7 +100,7 @@ src/
     case-study/             Components used only by the case study template
     layout/                 Header, Footer, MobileNav
     providers/              LenisProvider
-    seo/                    JSON-LD
+seo/                    JSON-LD
     animations/             Convenience re-exports of the motion wrappers
   hooks/                    useLenis
   lib/
@@ -42,15 +114,12 @@ public/
   og/                       Open Graph image placeholder
   resume.pdf                Placeholder — replace with a real resume
 ```
-
-## Replacing placeholder content
-
-Everything is data-driven, so real content can replace placeholders without touching component code:
-
-- **Copy & data** — edit the files in `src/lib/data/*` and `src/lib/constants/site.ts`.
-- **Images** — drop real files into the matching `public/images/*` folder using the same filenames referenced in `src/lib/data/*`, or update the paths in the data files.
-- **Resume** — replace `public/resume.pdf`.
-
 ## Design system
 
 See `design-system.md` at the project root for the full color, typography, spacing, motion, and component reference this project was built against.
+
+
+
+## Author
+
+**Maheen Zuhra**
