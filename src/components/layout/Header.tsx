@@ -44,43 +44,22 @@ export function Header() {
   }, []);
 
   return (
-    <header
-      className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ease-out ${
-        scrolled
-          ? "border-b border-border bg-bg/70 backdrop-blur-md"
-          : "border-b border-transparent bg-transparent"
-      }`}
-    >
+    // <header
+    //   className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ease-out ${
+    //     scrolled
+    //       ? "border-b border-border bg-bg/70 backdrop-blur-md"
+    //       : "border-b border-transparent bg-transparent"
+    //   }`}
+    // >
+<header
+  className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ease-out ${
+    scrolled
+      ? "border-b border-border bg-bg/80 backdrop-blur-xl"
+      : "border-b border-transparent bg-bg/40 backdrop-blur-md"
+  }`}
+>
       <div className="mx-auto flex max-w-[1280px] items-center justify-between px-6 py-5 lg:px-8">
-        {/* <Link
-          href="/" className="group flex items-center gap-3">
-      
-        {/* <Image
-    src="/images/logo.png"
-    alt="Maheen Zuhra Logo"
-    width={90}
-    height={90}
-    priority
-  /><span
-    className="
-      max-w-0
-      overflow-hidden
-      whitespace-nowrap
-      opacity-0
-      transition-all
-      duration-300
-      group-hover:max-w-[180px]
-      group-hover:opacity-100
-    
-    "
-  >
-    Maheen Zuhra
-  </span> */}
-
-        {/* </Link> */}
-
-    <Logo />
-
+        <Logo />
 
         <nav aria-label="Primary" className="hidden items-center gap-8 md:flex">
           {navLinks.map((link) => (

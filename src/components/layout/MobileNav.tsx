@@ -144,7 +144,7 @@ export function MobileNav() {
               duration: duration.base,
               ease,
             }}
-            className="fixed inset-x-0 bottom-0 top-[73px] z-[999] flex flex-col bg-bg px-6 pb-10 pt-10"
+            className="fixed inset-x-0 top-[73px] z-40 flex flex-col bg-bg px-6 pb-10 pt-10"
           >
             {/* Navigation Links */}
             <nav

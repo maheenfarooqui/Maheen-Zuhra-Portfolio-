@@ -1,93 +1,3 @@
-// "use client";
-
-// import Link from "next/link";
-// import Image from "next/image";
-// import { motion } from "framer-motion";
-
-// export function Logo() {
-//   return (
-//     <Link href="/" className="group inline-flex items-center">
-//       <motion.div
-//         initial={false}
-//         whileHover="hover"
-//         className="flex items-center"
-//       >
-//         {/* Logo */}
-//         <motion.div
-//           variants={{
-//             hover: {
-//               x: -4,
-//               transition: {
-//                 type: "spring",
-//                 stiffness: 320,
-//                 damping: 22,
-//               },
-//             },
-//           }}
-//           className="relative flex items-center"
-//         >
-//           <Image
-//             src="/images/logo.png"
-//             alt="Maheen Zuhra"
-//             width={90}
-//             height={90}
-//             priority
-//           />
-//         </motion.div>
-
-//         {/* Growing Line */}
-//         <motion.div
-//           variants={{
-//             hover: {
-//               width: 42,
-//               opacity: 1,
-//             },
-//           }}
-//           transition={{
-//             duration: 0.22,
-//             ease: [0.22, 1, 0.36, 1],
-//           }}
-//           initial={{
-//             width: 0,
-//             opacity: 0,
-//           }}
-//           className="mx-2 h-px bg-black"
-//         />
-
-//         {/* Name */}
-//         <motion.span
-//           variants={{
-//             hover: {
-//               opacity: 1,
-//               clipPath: "inset(0% 0% 0% 0%)",
-//               x: 0,
-//             },
-//           }}
-//           transition={{
-//             duration: 0.25,
-//             ease: [0.22, 1, 0.36, 1],
-//           }}
-//           initial={{
-//             opacity: 0,
-//             clipPath: "inset(0 100% 0 0)",
-//             x: -8,
-//           }}
-//           className="overflow-hidden whitespace-nowrap font-heading text-[16px] font-medium tracking-[-0.02em]"
-//         >
-//           aheen Zuhra
-//         </motion.span>
-//       </motion.div>
-//     </Link>
-//   );
-// }
-
-
-
-
-
-
-
-
 "use client";
 
 import { useState } from "react";
@@ -152,13 +62,14 @@ export function Logo() {
           }}
           className="relative z-10"
         >
-          <Image
-            src="/images/logo.png"
-            alt="Maheen Zuhra"
-            width={122}
-            height={33}
-            priority
-          />
+         <Image 
+  src="/images/logo.png" 
+  alt="Maheen Zuhra" 
+  width={122} 
+  height={33} 
+  priority
+  className="h-auto w-[90px] md:w-[122px]"
+/>
         </motion.div>
       </div>
     </Link>
