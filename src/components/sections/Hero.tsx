@@ -64,7 +64,7 @@ export function Hero() {
         <FadeIn delay={1.1}>
           <div className="mt-10 flex w-full flex-col gap-4 sm:w-auto sm:flex-row lg:mt-12">
             <Button href="#work" variant="primary">
-              View Selected Work
+              Explore My Work
             </Button>
             <Button
               href="/resume.pdf"
