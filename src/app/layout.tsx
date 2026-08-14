@@ -6,8 +6,8 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { PersonJsonLd } from "@/components/seo/PersonJsonLd";
 import { BackgroundEffects } from "@/components/shared/BackgroundEffects";
-import { Cursor } from "@/components/shared/Cursor";
- import "./globals.css";
+
+import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -49,7 +49,6 @@ export default function RootLayout({
         <PersonJsonLd />
         <LenisProvider>
           <BackgroundEffects />
-          <Cursor />
           <div className="relative z-10">
             <Header />
             {children}
