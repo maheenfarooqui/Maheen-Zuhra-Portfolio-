@@ -19,15 +19,15 @@ export function Footer() {
         {/* Left */}
         <div>
           <h3 className="font-heading text-[25px] font-medium tracking-[-0.02em] text-text-primary">
-            Let&apos;s keep in touch.
+            Let&apos;s keep in touch
           </h3>
 
           <p className="mt-5 max-w-[34ch] text-[16px] leading-[1.7] text-text-secondary">
-            Available for remote opportunities.
+            Available for remote opportunities
             <br />
-            Currently based in Pakistan.
+            Currently based in Pakistan
             <br />
-            Working worldwide.
+            Working worldwide
           </p>
         </div>
 

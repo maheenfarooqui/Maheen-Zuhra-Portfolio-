@@ -12,8 +12,6 @@ const EMAIL_BENEFITS = [
   "Product Discussions",
 ];
 
-
-
 const whatsappHref = `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(
   "Hi Maheen, I found your portfolio and would love to connect.",
 )}`;
@@ -44,12 +42,12 @@ export function Contact() {
           <div className="lg:col-span-5">
             <Reveal className="max-w-[640px] lg:sticky lg:top-32">
               <h2 className="font-heading text-[36px] font-medium leading-[1.1] tracking-[-0.015em] text-text-primary lg:text-[44px]">
-                Let is Build Something Together
+                Let&apos;s Build Something Together
               </h2>
 
               <p className="mt-5 max-w-[52ch] text-[16px] leading-[1.6] text-text-secondary lg:text-[18px]">
                 Whether you are hiring for a frontend role, planning a new
-                product, or looking for someone to bring an idea to life, I have
+                product, or looking for someone to bring an idea to life, I&apos;d
                 love to hear from you. The easiest way to get in touch is
                 through email or WhatsApp.
               </p>
@@ -152,8 +150,6 @@ export function Contact() {
             </div>
           </div>
         </div>
-
-  
 
         {/* Closing note
         <motion.div

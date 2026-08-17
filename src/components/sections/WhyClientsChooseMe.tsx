@@ -17,7 +17,7 @@ export function WhyClientsChooseMe() {
       <div className="mx-auto max-w-[1280px] px-6 py-16 lg:px-8 lg:py-24">
         <Reveal className="max-w-[640px]">
           <h2 className="font-heading text-[36px] font-medium leading-[1.1] tracking-[-0.015em] text-text-primary lg:text-[44px]">
-          What It is Like to Work With Me
+          What It&apos;s Like to Work With Me
           </h2>
           <p className="mt-5 max-w-[52ch] text-[16px] leading-[1.6] text-text-secondary lg:text-[18px]">
             Good products are built through clear communication, thoughtful decisions, and consistent execution. That is the standard I aim to bring to every project.
