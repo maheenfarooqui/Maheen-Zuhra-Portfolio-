@@ -7,6 +7,7 @@ import { BuildingWithAI } from "@/components/sections/BuildingWithAI";
 import { WhyClientsChooseMe } from "@/components/sections/WhyClientsChooseMe";
 import { Contact } from "@/components/sections/Contact";
 import { site } from "@/lib/constants/site";
+import { BackToTop } from "@/components/shared/BackToTop";
 
 export const metadata: Metadata = {
   title: site.title,
@@ -29,6 +30,7 @@ export default function HomePage() {
       <BuildingWithAI />
       <WhyClientsChooseMe />
       <Contact />
+       <BackToTop />
     </main>
   );
 }
