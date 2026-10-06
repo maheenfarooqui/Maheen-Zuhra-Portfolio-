@@ -16,17 +16,6 @@ const whatsappHref = `https://wa.me/${site.whatsappNumber}?text=${encodeURICompo
   "Hi Maheen, I found your portfolio and would love to connect.",
 )}`;
 
-/**
- * Contact — the closing section, using the same 5/7 split as Approach,
- * Building with AI, Why Clients Choose Me, and What's Next — mirrored
- * so the cards sit left (7 cols) and the text sits right (5 cols,
- * sticky), matching the rest of the site's rhythm. No form: every path
- * to reach out is a single click. Cards lift and brighten on hover;
- * the underline links use a background-size reveal rather than
- * text-decoration. Fades in once on scroll and honors
- * prefers-reduced-motion for the one continuous animation (the status
- * dot) — everything else here already only plays once.
- */
 export function Contact() {
   const reduceMotion = useReducedMotion();
 
@@ -42,14 +31,12 @@ export function Contact() {
           <div className="lg:col-span-5">
             <Reveal className="max-w-[640px] lg:sticky lg:top-32">
               <h2 className="font-heading text-[36px] font-medium leading-[1.1] tracking-[-0.015em] text-text-primary lg:text-[44px]">
-                Let&apos;s Build Something Together
+                Let&apos;s Get You More Customers
               </h2>
 
               <p className="mt-5 max-w-[52ch] text-[16px] leading-[1.6] text-text-secondary lg:text-[18px]">
-                Whether you are hiring for a frontend role, planning a new
-                product, or looking for someone to bring an idea to life, I&apos;d
-                love to hear from you. The easiest way to get in touch is
-                through email or WhatsApp.
+                Tell me about your business and what you need. I&apos;ll reply
+                with ideas and a clear price, no obligation.
               </p>
 
               <div className="mt-8 inline-flex items-center gap-3 px-5 py-2.5">
@@ -71,7 +58,7 @@ export function Contact() {
                 />
 
                 <span className="text-[13px] font-medium text-text-secondary">
-                  Currently Open for Remote Opportunities & Freelance Projects
+                  Also open to remote frontend roles.
                 </span>
               </div>
             </Reveal>
@@ -142,7 +129,7 @@ export function Contact() {
                     external
                     className="mt-10 w-full"
                   >
-                    Start a Conversation
+                    Chat on WhatsApp
                     <ArrowRight className="h-4 w-4" strokeWidth={1.5} />
                   </Button>
                 </div>

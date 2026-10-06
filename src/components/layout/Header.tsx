@@ -6,6 +6,7 @@ import { navLinks } from "@/lib/constants/nav";
 import { Button } from "@/components/shared/Button";
 import { MobileNav } from "@/components/layout/MobileNav";
 import { Logo } from "@/components/layout/Logo";
+import { site } from "@/lib/constants/site";
 
 /**
  * Transparent at the top, blurred with a hairline border once the page
@@ -15,7 +16,9 @@ import { Logo } from "@/components/layout/Logo";
 export function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [activeId, setActiveId] = useState<string | null>(null);
-
+ const whatsappHref = `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(
+    "Hi Maheen, I found your portfolio and would love to connect.",
+  )}`;
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
     onScroll();
@@ -85,12 +88,12 @@ export function Header() {
 
         <div className="hidden md:block">
           <Button
-            href="/resume.pdf"
+            href={whatsappHref}
             variant="secondary"
             external
             className="!w-auto !px-6 !py-2.5 !text-[14px]"
           >
-            Resume
+            WhatsApp Me
           </Button>
         </div>
 

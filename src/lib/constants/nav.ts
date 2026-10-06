@@ -7,7 +7,6 @@ export interface NavLink {
 
 export const navLinks: NavLink[] = [
   { label: "Work", href: "/#work", sectionId: "work" },
-  { label: "Approach", href: "/#approach", sectionId: "approach" },
-  { label: "Process", href: "/#process", sectionId: "process" },
+  { label: "Services", href: "/#services", sectionId: "services" },
   { label: "Contact", href: "/#contact", sectionId: "contact" },
 ];

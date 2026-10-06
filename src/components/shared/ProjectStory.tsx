@@ -1,4 +1,3 @@
-
 import { ImageReveal } from "@/components/shared/ImageReveal";
 import { Reveal } from "@/components/shared/Reveal";
 import { Button } from "@/components/shared/Button";
@@ -9,21 +8,13 @@ interface ProjectStoryProps {
   index: number;
 }
 
-/**
- * Full-width image on top, then a two-column layout below it: the
- * project identity (number, name, summary, buttons) sits in a sticky
- * left column, while Problem / Solution / Result / Engineering
- * Insights / Technology scroll past it on the right.
- */
 export function ProjectStory({ project, index }: ProjectStoryProps) {
   const number = String(index + 1).padStart(2, "0");
 
   return (
     <article className="group">
       {/* Large project image, full width */}
-       <div className="relative block">
-      
-      
+      <div className="relative block">
         <div className="overflow-hidden rounded-t-xl border border-border-strong bg-bg-elevated p-2 transition-colors duration-300 group-hover:border-text-tertiary lg:p-3">
           <ImageReveal
             src={project.image}
@@ -49,21 +40,24 @@ export function ProjectStory({ project, index }: ProjectStoryProps) {
             </span>
 
             <h3 className="mt-4 font-heading text-[28px] font-medium leading-[1.15] tracking-[-0.01em] text-text-primary transition-transform duration-300 ease-out group-hover:translate-x-1 lg:text-[32px]">
-             
-                {project.name}
-              
+              {project.name}
             </h3>
 
             <p className="mt-3 max-w-[42ch] text-[16px] leading-[1.6] text-text-secondary">
               {project.summary}
             </p>
 
+            <p className="mt-3 max-w-[42ch] text-[16px] leading-[1.6] text-text-secondary">
+              <span className="text-[13px] font-medium uppercase tracking-[0.08em] text-text-tertiary">
+                Who it's for
+              </span>{" "}
+              <br />
+              {project.for}
+            </p>
+
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">
               <Button href={project.liveUrl} variant="primary" external>
                 Live Demo
-              </Button>
-              <Button href={project.githubUrl} variant="secondary" external>
-                GitHub Repository
               </Button>
             </div>
           </Reveal>
@@ -82,7 +76,7 @@ export function ProjectStory({ project, index }: ProjectStoryProps) {
               </div>
               <div>
                 <dt className="text-[13px] font-medium uppercase tracking-[0.08em] text-text-tertiary">
-                  Solution
+                  What I did
                 </dt>
                 <dd className="mt-2 max-w-[52ch] text-[15px] leading-[1.7] text-text-secondary">
                   {project.solution}
@@ -90,7 +84,7 @@ export function ProjectStory({ project, index }: ProjectStoryProps) {
               </div>
               <div>
                 <dt className="text-[13px] font-medium uppercase tracking-[0.08em] text-text-tertiary">
-                  Result
+                  The Result
                 </dt>
                 <dd className="mt-2 max-w-[52ch] text-[15px] leading-[1.7] text-text-secondary">
                   {project.result}
@@ -99,29 +93,7 @@ export function ProjectStory({ project, index }: ProjectStoryProps) {
 
               <div>
                 <dt className="text-[13px] font-medium uppercase tracking-[0.08em] text-text-tertiary">
-                  Engineering Insights
-                </dt>
-                <dd className="mt-4">
-                  <ul className="space-y-3">
-                    {project.learning.map((item) => (
-                      <li
-                        key={item}
-                        className="flex items-start gap-3 text-[15px] leading-[1.6] text-text-secondary"
-                      >
-                        <span
-                          aria-hidden="true"
-                          className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-text-primary"
-                        />
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
-                </dd>
-              </div>
-
-              <div>
-                <dt className="text-[13px] font-medium uppercase tracking-[0.08em] text-text-tertiary">
-                  Technology
+                  Built With
                 </dt>
                 <dd className="mt-4">
                   <ul

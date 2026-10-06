@@ -3,9 +3,9 @@
 import { motion } from "framer-motion";
 
 const ROWS: { words: string[]; duration: number; reverse?: boolean }[] = [
-  { words: ["React", "Performance", "TypeScript"], duration: 70 },
-  { words: ["Next.js", "AI", "Accessibility"], duration: 85, reverse: true },
-  { words: ["Accessibility", "React", "Next.js"], duration: 75 },
+  { words: ["Business Websites", " Online Stores", "Restaurant Ordering"], duration: 70 },
+  { words: ["Booking Systems", "Mobile-Friendly", "WhatsApp Ready"], duration: 85, reverse: true },
+  { words: ["WhatsApp Ready", "Booking Systems", "Mobile-Friendly"], duration: 75 },
 ];
 
 /**

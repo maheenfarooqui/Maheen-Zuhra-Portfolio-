@@ -1,13 +1,13 @@
 export const site = {
   name: "Maheen Zuhra",
-  title: "Maheen Zuhra — Frontend Engineer",
+  title: "Maheen Zuhra | Website Developer for Small Businesses",
   description:
-    "Frontend Engineer building fast, modern, AI-powered digital products — from first prototype to production.",
-  url: "https://maheenzuhra.com",
+    "I build fast, mobile-friendly websites and online stores for clinics, restaurants, and small businesses. Contact me on WhatsApp.",
+  url: "https://maheen-zuhra-portfolio.vercel.app/",
   email: "maheenzuhra@gmail.com",
   phoneDisplay: "+92 311 2277854",
   /** Digits only (E.164, no "+"), as required by the wa.me link format. */
-  whatsappNumber: "15551234567",
+  whatsappNumber: "923112277854",
   github: "https://github.com/maheenfarooqui",
   linkedin: "https://www.linkedin.com/in/maheen-zuhra/",
 } as const;

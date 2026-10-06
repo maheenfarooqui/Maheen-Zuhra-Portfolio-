@@ -1,13 +1,11 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/sections/Hero";
 import { SelectedWork } from "@/components/sections/SelectedWork";
-import { Approach } from "@/components/sections/Approach";
-import { DevelopmentProcess } from "@/components/sections/DevelopmentProcess";
-import { BuildingWithAI } from "@/components/sections/BuildingWithAI";
-import { WhyClientsChooseMe } from "@/components/sections/WhyClientsChooseMe";
+import { Services } from "@/components/sections/Services";
 import { Contact } from "@/components/sections/Contact";
 import { site } from "@/lib/constants/site";
 import { BackToTop } from "@/components/shared/BackToTop";
+import { HowItWorks } from "@/components/sections/HowItWorks";
 
 export const metadata: Metadata = {
   title: site.title,
@@ -25,12 +23,10 @@ export default function HomePage() {
     <main className="bg-transparent">
       <Hero />
       <SelectedWork />
-      <Approach />
-      <DevelopmentProcess />
-      <BuildingWithAI />
-      <WhyClientsChooseMe />
+      <Services />
+      <HowItWorks />
       <Contact />
-       <BackToTop />
+      <BackToTop />
     </main>
   );
 }

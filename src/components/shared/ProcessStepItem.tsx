@@ -1,5 +1,6 @@
 import { Reveal } from "@/components/shared/Reveal";
-import type { ProcessStep as ProcessStepType } from "@/lib/data/process";
+
+ import type { ProcessStep as ProcessStepType } from "@/lib/data/howItWorks";
 
 interface ProcessStepProps {
   step: ProcessStepType;
@@ -23,7 +24,11 @@ export function ProcessStepItem({ step, index }: ProcessStepProps) {
         className="absolute left-6 top-2 h-2.5 w-2.5 -translate-x-1/2 rounded-full bg-text-primary lg:left-1/2"
       />
 
-      <div className={isEven ? "lg:col-start-1 lg:pr-12" : "lg:col-start-2 lg:pl-12"}>
+      <div
+        className={
+          isEven ? "lg:col-start-1 lg:pr-12" : "lg:col-start-2 lg:pl-12"
+        }
+      >
         <Reveal>
           <span className="font-heading text-[56px] font-medium leading-none text-text-tertiary/30 lg:text-[64px]">
             {number}
