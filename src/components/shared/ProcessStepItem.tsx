@@ -1,9 +1,9 @@
 import { Reveal } from "@/components/shared/Reveal";
 
- import type { ProcessStep as ProcessStepType } from "@/lib/data/howItWorks";
+ import type { HowItWorksStep } from "@/lib/data/howItWorks";
 
 interface ProcessStepProps {
-  step: ProcessStepType;
+  step: HowItWorksStep;
   index: number;
 }
 
