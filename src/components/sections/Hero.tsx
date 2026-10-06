@@ -6,23 +6,7 @@ import { BackgroundWords } from "@/components/shared/BackgroundWords";
 import { Button } from "@/components/shared/Button";
 import { site } from "@/lib/constants/site";
 
-/**
- * Hero — redesigned per the "editorial magazine cover" brief.
- * Design System unchanged: same tokens, fonts, spacing scale, and
- * motion vocabulary (RevealText / FadeIn / ImageReveal, all playing
- * once). Only this section's composition changes — single centered
- * column, portrait embedded inside the name typography instead of a
- * second column.
- *
- * Animation sequence (plays once):
- * 1. Label fades       (t = 0.0s)
- * 2. Name reveals       (t = 0.2s)
- * 3. Portrait fades in  (t = 0.6s)
- * 4. Statement fades up (t = 0.8s)
- * 5. Paragraph fades up (t = 0.95s)
- * 6. Buttons fade up    (t = 1.1s)
- * 7. Scroll indicator   (t = 1.4s)
- */
+
 export function Hero() {
   const whatsappHref = `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(
     "Hi Maheen, I found your portfolio and would love to connect.",
