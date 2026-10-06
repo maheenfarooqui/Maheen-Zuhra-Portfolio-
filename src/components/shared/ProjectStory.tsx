@@ -49,8 +49,8 @@ export function ProjectStory({ project, index }: ProjectStoryProps) {
 
             <p className="mt-3 max-w-[42ch] text-[16px] leading-[1.6] text-text-secondary">
               <span className="text-[13px] font-medium uppercase tracking-[0.08em] text-text-tertiary">
-                Who it's for
-              </span>{" "}
+                Who It&apos;s for
+              </span>
               <br />
               {project.for}
             </p>

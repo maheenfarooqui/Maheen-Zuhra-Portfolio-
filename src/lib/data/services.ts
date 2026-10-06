@@ -26,7 +26,7 @@ export const services: Service[] = [
   {
     title: "Website Redesign",
     description:
-      "Already have a slow or outdated website? I'll make it fast, mobile-friendly, and easy for customers to contact you.",
+      "Already have a slow or outdated website? I&apos;ll make it fast, mobile-friendly, and easy for customers to contact you.",
     startingPrice: "10,000",
   },
 ];

@@ -42,7 +42,7 @@ export const projects: Project[] = [
     summary: "Website for Gyms and Fitness Studios",
     for: "Gyms, fitness studios, and personal trainers",
     problem:
-      "Many gyms have no website, or one that is hard to use on mobile, so new members can't easily find fees, timings, or how to join.",
+      "Many gyms have no website, or one that is hard to use on mobile, so new members can&apos;t easily find fees, timings, or how to join.",
 
     solution:
       "Built a modern, mobile-friendly gym website that shows membership plans, trainers, timings, and location, with a one-tap WhatsApp button so visitors can join or ask questions instantly.",
@@ -111,7 +111,7 @@ export const projects: Project[] = [
     summary: "Online Invitation for Weddings and Events",
     for: "Families and couples planning a wedding or event",
     problem:
-      "Printed cards are costly and can't be updated, and guests keep asking for the date, venue, and directions.",
+      "Printed cards are costly and can&apos;t be updated, and guests keep asking for the date, venue, and directions.",
 
     solution:
       "Designed a beautiful digital invitation that opens on any phone and shares all the details in one place, including the event schedule and venue location, and is easy to share on WhatsApp.",
