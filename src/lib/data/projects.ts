@@ -27,13 +27,7 @@ export const projects: Project[] = [
     result:
       "A professional first impression and an easier way for clients to contact the business.",
 
-    tech: [
-      "React",
-      "Vite",
-      "Tailwind CSS",
-      "JavaScript",
-      "Lucide React",
-    ],
+    tech: ["React", "Vite", "Tailwind CSS", "JavaScript", "Lucide React"],
 
     liveUrl: "https://siddiquiconsultant.netlify.app/",
 
@@ -42,18 +36,42 @@ export const projects: Project[] = [
     alt: "Siddiqui Consultant website homepage displayed on a laptop.",
   },
   {
+    name: "Gym Website",
+    slug: "gym-website",
+
+    summary: "Website for Gyms and Fitness Studios",
+    for: "Gyms, fitness studios, and personal trainers",
+    problem:
+      "Many gyms have no website, or one that is hard to use on mobile, so new members can't easily find fees, timings, or how to join.",
+
+    solution:
+      "Built a modern, mobile-friendly gym website that shows membership plans, trainers, timings, and location, with a one-tap WhatsApp button so visitors can join or ask questions instantly.",
+
+    result:
+      "A professional online presence that turns visitors into members.",
+
+    tech: ["React", "Tailwind CSS"],
+
+    liveUrl: "https://gym-demo-sigma-lime.vercel.app/",
+
+    image: "/images/projects/gym.png",
+
+    alt: "Gym website homepage displayed on a laptop.",
+  },
+  {
     name: "Bite Reserve",
     slug: "Bite Reserve",
 
     summary: "Restaurant Ordering & Table Booking System",
     for: "Restaurants and cafes",
     problem:
-      "Orders and table reservations were handled over phone calls and messages, which made tracking difficult and caused confusio",
+      "Orders and table reservations were handled over phone calls and messages, which made tracking difficult and caused confusion.",
 
     solution:
-      "Built a website where customers can order food and book tables online, plus an admin dashboard where staff can update each order from Pending to Preparing to Completed in real time",
+      "Built a website where customers can order food and book tables online, plus an admin dashboard where staff can update each order from Pending to Preparing to Completed in real time.",
+
     result:
-      "Faster order handling, fewer mistakes, and customers who always know the status of their order",
+      "Faster order handling, fewer mistakes, and customers who always know the status of their order.",
 
     tech: ["React", "Vite", "Tailwind CSS", "Firebase", "Lucide React"],
 
@@ -68,8 +86,7 @@ export const projects: Project[] = [
     slug: "Nex Mart",
 
     summary: "Online Store for Small Sellers",
-    for:
-      " Small sellers who currently sell only through Instagram or DMs",
+    for: "Small sellers who currently sell only through Instagram or DMs",
     problem:
       "Products, prices, and orders get lost in DMs, and customers have no simple way to browse and buy.",
 
@@ -85,6 +102,29 @@ export const projects: Project[] = [
 
     image: "/images/projects/nexmart.png",
 
-    alt: "Nex Mart marketplace homepage displayed on a laptop screen",
+    alt: "Nex Mart marketplace homepage displayed on a laptop screen.",
+  },
+  {
+    name: "Digital Wedding Card",
+    slug: "digital-wedding-card",
+
+    summary: "Online Invitation for Weddings and Events",
+    for: "Families and couples planning a wedding or event",
+    problem:
+      "Printed cards are costly and can't be updated, and guests keep asking for the date, venue, and directions.",
+
+    solution:
+      "Designed a beautiful digital invitation that opens on any phone and shares all the details in one place, including the event schedule and venue location, and is easy to share on WhatsApp.",
+
+    result:
+      "Guests get everything in one link, and the family saves on printing and repeated phone calls.",
+
+    tech: ["React", "Tailwind CSS"],
+
+    liveUrl: "https://wedding-card-orpin.vercel.app/",
+
+    image: "/images/projects/weding.png",
+
+    alt: "Digital wedding invitation displayed on a phone and laptop.",
   },
 ];
