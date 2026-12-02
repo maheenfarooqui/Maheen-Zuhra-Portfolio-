@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Hero } from "@/components/sections/Hero";
 import { SelectedWork } from "@/components/sections/SelectedWork";
 import { Services } from "@/components/sections/Services";
+import { About } from "@/components/sections/About"
 import { Contact } from "@/components/sections/Contact";
 import { site } from "@/lib/constants/site";
 import { BackToTop } from "@/components/shared/BackToTop";
@@ -25,6 +26,7 @@ export default function HomePage() {
       <SelectedWork />
       <Services />
       <HowItWorks />
+      <About />
       <Contact />
       <BackToTop />
     </main>
