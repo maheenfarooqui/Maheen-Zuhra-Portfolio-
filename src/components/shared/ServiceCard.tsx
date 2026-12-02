@@ -13,9 +13,9 @@ export function ServiceCard({ service }: ServiceCardProps) {
       <p className="mt-3 text-[15px] leading-[1.6] text-text-secondary">
         {service.description}
       </p>
-      <p className="mt-3 text-[15px] leading-[1.6] text-text-secondary">
+      {/* <p className="mt-3 text-[15px] leading-[1.6] text-text-secondary">
        Starting from Rs. {service.startingPrice}
-      </p>
+      </p> */}
     </div>
   );
 }

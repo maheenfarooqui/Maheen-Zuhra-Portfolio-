@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { ReactNode } from "react";
+import type {MouseEventHandler, ReactNode } from "react";
 
 interface ButtonProps {
   href: string;
@@ -7,6 +7,7 @@ interface ButtonProps {
   variant?: "primary" | "secondary";
   external?: boolean;
   className?: string;
+  onClick?: MouseEventHandler<HTMLAnchorElement>;
 }
 
 const base =
@@ -28,10 +29,12 @@ export function Button({
   variant = "primary",
   external = false,
   className = "",
+  onClick,
 }: ButtonProps) {
   return (
     <Link
       href={href}
+      onClick={onClick}
       target={external ? "_blank" : undefined}
       rel={external ? "noopener noreferrer" : undefined}
       className={`${base} ${variants[variant]} ${className}`}

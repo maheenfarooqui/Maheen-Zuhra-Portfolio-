@@ -15,7 +15,7 @@ export function SelectedWork() {
             My Work
           </h2>
           <p className="mt-5 max-w-[52ch] text-[16px] leading-[1.6] text-text-secondary lg:text-[18px]">
-            Real websites built to solve real business problems
+            Full-stack apps, dashboards and online stores built with MERN and Next.js.
           </p>
         </Reveal>
 

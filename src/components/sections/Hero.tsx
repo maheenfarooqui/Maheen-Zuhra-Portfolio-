@@ -4,25 +4,21 @@ import { RevealText } from "@/components/shared/RevealText";
 import { FadeIn } from "@/components/shared/FadeIn";
 import { BackgroundWords } from "@/components/shared/BackgroundWords";
 import { Button } from "@/components/shared/Button";
-import { site } from "@/lib/constants/site";
 
 
 export function Hero() {
-  const whatsappHref = `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(
-    "Hi Maheen, I found your portfolio and would love to connect.",
-  )}`;
   return (
     <section
       aria-label="Introduction"
-      className="relative flex h-screen w-full flex-col items-center justify-center overflow-hidden bg-transparent"
+      className="relative flex min-h-screen w-full flex-col items-center justify-center overflow-hidden bg-transparent pt-20"
     >
       <BackgroundWords />
 
       <div className="relative z-10 mx-auto flex w-full max-w-[900px] flex-col items-center px-6 text-center mt-10">
         <FadeIn delay={0}>
-          <span className="text-[13px] font-medium uppercase tracking-[0.08em] text-text-tertiary">
-            Website Developer for Small Businesses
-          </span>
+  <span className="text-[13px] font-medium uppercase tracking-[0.08em] text-text-tertiary">
+  Open to remote roles & freelance projects
+</span>
         </FadeIn>
 
         <div className="mt-6 flex flex-col items-center lg:mt-8">
@@ -38,25 +34,24 @@ export function Hero() {
 
         <FadeIn delay={0.8} y={16}>
           <p className="mt-10 max-w-[36ch] font-heading text-[22px] font-medium leading-[1.35] tracking-[-0.01em] text-text-primary sm:text-[26px] lg:mt-8 lg:text-[28px]">
-            I build websites that bring customers to your business
+            Full-Stack Developer | AI-Accelerated Development for Faster Delivery
           </p>
         </FadeIn>
 
         <FadeIn delay={0.95}>
           <p className="mt-5 max-w-[48ch] text-[16px] leading-[1.7] text-text-secondary">
-            Fast, mobile-friendly websites and online stores for clinics,
-            restaurants, shops, and small businesses. Your customers can call or
-            WhatsApp you in one tap
+            I help founders and small brands launch e-commerce stores, dashboards and MVPs. I use AI tools to speed up delivery without cutting quality. Open to remote full-stack roles and freelance projects.
           </p>
         </FadeIn>
 
         <FadeIn delay={1.1}>
           <div className="mt-10 flex w-full flex-col gap-4 sm:w-auto sm:flex-row lg:mt-12">
-            <Button href={whatsappHref} variant="primary" external>
-              Chat on WhatsApp
-            </Button>
-            <Button href="#work" variant="secondary" data-cursor="button">
+            
+            <Button href="#work" variant="primary" data-cursor="button">
               See My Work
+            </Button>
+            <Button href="/Maheen-Zuhra-Resume.pdf" variant="secondary" external>
+              View Resume
             </Button>
           </div>
         </FadeIn>

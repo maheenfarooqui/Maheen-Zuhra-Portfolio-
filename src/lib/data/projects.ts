@@ -13,6 +13,92 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+    {
+    name: "Al-Nahal Honey",
+    slug: "al-nahal-honey",
+
+    summary: "Demo Project: Full-Stack E-commerce Store",
+    for: "Small brands that want to sell their products online",
+    problem:
+      "Small brands often sell through chats and social media, where products, orders and customer details are hard to manage.",
+
+    solution:
+      "Built a full-stack online store with a product catalog, product details, shopping cart and checkout flow, email and Google login, and an admin panel to create, edit and delete products with image uploads.",
+
+    result:
+      "A complete store flow from browsing to checkout, and an admin who can manage products without touching code.",
+
+    tech: [
+      "React",
+      "Redux Toolkit",
+      "Tailwind CSS",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "JWT",
+      "ImageKit",
+    ],
+
+    liveUrl: "https://al-nahal.vercel.app/",
+
+    image: "/images/projects/al-nahal.png",
+
+    alt: "Al-Nahal Honey online store homepage displayed on a laptop.",
+  },
+  {
+    name: "Inventory & Warehouse System",
+    slug: "inventory-warehouse-system",
+
+    summary: "Demo Project: Role-Based Inventory Management",
+    for: "Businesses that manage products across warehouses",
+    problem:
+      "Tracking stock in spreadsheets makes it easy to lose track of what is in which warehouse, and to sell items that are not actually available.",
+
+    solution:
+      "Built a role-based system for Admins, Warehouse Managers, Suppliers and Sales Representatives, with stock-in and stock-out tracking, sales orders that check available stock, supply requests and low-stock alerts.",
+
+    result:
+      "Stock can never go negative, every movement is recorded, and low-stock products are flagged automatically.",
+
+    tech: [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "JWT",
+      "bcrypt",
+      "ImageKit",
+    ],
+
+    liveUrl: "https://inventory-warehouse-system.vercel.app/",
+
+    image: "/images/projects/inventory.png",
+
+    alt: "Inventory and warehouse management dashboard displayed on a laptop.",
+  },
+  {
+    name: "Clinic Appointment System",
+    slug: "clinic-appointment-system",
+
+    summary: "Demo Project: Online Appointment Booking",
+    for: "Clinics and doctors who take appointments from patients",
+    problem:
+      "Booking appointments by phone leads to confusion, double bookings and patients who never know if their request was accepted.",
+
+    solution:
+      "Built separate dashboards for patients, doctors and admins. Patients search for doctors and book appointments, doctors approve or reject requests, and admins manage users and monitor all appointments.",
+
+    result:
+      "Patients can see the status of every request, and doctors handle all their appointments in one place.",
+
+    tech: ["React", "Node.js", "Express", "MongoDB", "JWT", "bcrypt"],
+
+    liveUrl: "https://appointment-clinic-demo-system.vercel.app/",
+
+    image: "/images/projects/clinic.png",
+
+    alt: "Clinic appointment system dashboard displayed on a laptop.",
+  },
   {
     name: "Siddiqui Consultant",
     slug: "Siddiqui Consultant",
@@ -42,7 +128,7 @@ export const projects: Project[] = [
     summary: "Website for Gyms and Fitness Studios",
     for: "Gyms, fitness studios, and personal trainers",
     problem:
-      "Many gyms have no website, or one that is hard to use on mobile, so new members can&apos;t easily find fees, timings, or how to join.",
+      "Many gyms have no website, or one that is hard to use on mobile, so new members can't easily find fees, timings, or how to join.",
 
     solution:
       "Built a modern, mobile-friendly gym website that shows membership plans, trainers, timings, and location, with a one-tap WhatsApp button so visitors can join or ask questions instantly.",
@@ -111,7 +197,7 @@ export const projects: Project[] = [
     summary: "Online Invitation for Weddings and Events",
     for: "Families and couples planning a wedding or event",
     problem:
-      "Printed cards are costly and can&apos;t be updated, and guests keep asking for the date, venue, and directions.",
+      "Printed cards are costly and can't be updated, and guests keep asking for the date, venue, and directions.",
 
     solution:
       "Designed a beautiful digital invitation that opens on any phone and shares all the details in one place, including the event schedule and venue location, and is easy to share on WhatsApp.",

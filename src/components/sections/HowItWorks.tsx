@@ -30,7 +30,7 @@ export function HowItWorks() {
             How It Works
           </h2>
           <p className="mt-5 max-w-[52ch] text-[16px] leading-[1.6] text-text-secondary lg:text-[18px]">
-              A simple, clear process from your first message to a live website.
+            A simple, clear process from your first message to a live product.
           </p>
         </Reveal>
 

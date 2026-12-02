@@ -19,17 +19,16 @@ export function Services() {
                   What I Can Build For You
                 </h2>
                 <p className="mt-5 max-w-[52ch] text-[16px] leading-[1.6] text-text-secondary lg:text-[18px]">
-                  Tell me about your business, and I can help build or improve
-                  your online presence to attract more visitors and convert
-                  them into paying clients.
+                  Tell me about your project, and I'll help you build it: from
+                  an online store or a business dashboard to a full web app,
+                  with clear scope and honest timelines.
                 </p>
                 <p className="mt-5 max-w-[52ch] text-[16px] leading-[1.6] text-text-secondary lg:text-[18px]">
-                Typical delivery: 5 to 10 days.
-
+                  Delivery time depends on the scope of the project.
                 </p>
                 <p className="mt-5 max-w-[52ch] text-[16px] leading-[1.6] text-text-secondary lg:text-[18px]">
-        
-Every website is mobile-friendly and fast.
+                  Every project is responsive, secure and built with clean,
+                  maintainable code.
                 </p>
               </Reveal>
             </div>

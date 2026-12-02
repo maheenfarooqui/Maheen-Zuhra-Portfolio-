@@ -6,14 +6,17 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { navLinks } from "@/lib/constants/nav";
 import { Button } from "@/components/shared/Button";
-import { ease, duration } from "@/lib/motion/variants";
-import { site } from "@/lib/constants/site";
+import { ease, duration } from "@/lib/motion/variants"
 
 export function MobileNav() {
-  const whatsappHref = `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(
-    "Hi Maheen, I found your portfolio and would love to connect.",
-  )}`;
   const [open, setOpen] = useState(false);
+  const handleHireMe = (e: React.MouseEvent) => {
+  e.preventDefault();
+  setOpen(false);
+  setTimeout(() => {
+    document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+  }, 300);
+};
   // CHANGE 2: Menu open hone par background/page ki scrolling lock hogi
   useEffect(() => {
     if (!open) return;
@@ -121,14 +124,14 @@ export function MobileNav() {
               ))}
             </nav>
 
-            {/* whatsapp Button */}
+            {/* Hire Me Button */}
            <Button
-                    href={whatsappHref}
+                    href="#contact"
                     variant="secondary"
-                    external
+                    onClick={handleHireMe}
                     className="mt-10 w-full"
                   >
-                    Start a Conversation
+                    Hire Me
                     <ArrowRight className="h-4 w-4" strokeWidth={1.5} />
                   </Button>
           </motion.div>

@@ -117,18 +117,9 @@ import { motion } from "framer-motion";
 />
       </div>
 
-      {/* Noise */}
-      <div className="absolute inset-0">
-        {/* Phase 4 */}
-        <div
-  className="absolute inset-0 opacity-[0.03] bg-repeat mix-blend-soft-light"
-  style={{
-    backgroundImage: "url('/images/noise.png')",
-  }}
-/>
-      </div>
+     
 
-      {/* Shooting Star */}
+    
     
     </div>
   );

@@ -4,7 +4,7 @@ import { Reveal } from "@/components/shared/Reveal";
 const FOOTER_LINKS = [
   { label: "LinkedIn", href: site.linkedin, external: true },
   { label: "GitHub", href: site.github, external: true },
-  { label: "Resume", href: "/resume.pdf", external: true },
+  { label: "Resume", href: "/Maheen-Zuhra-Resume.pdf", external: true },
 ];
 export function Footer() {
   return (
@@ -23,9 +23,9 @@ export function Footer() {
           </h3>
 
           <p className="mt-5 max-w-[34ch] text-[16px] leading-[1.7] text-text-secondary">
-            Available for remote opportunities
+            Open to remote full-stack roles &amp;freelance projects
             <br />
-            Currently based in Pakistan
+          Based in Pakistan
             <br />
             Working worldwide
           </p>
@@ -61,10 +61,10 @@ export function Footer() {
 
         <div className="flex flex-col gap-3 text-[13px] text-text-tertiary lg:flex-row lg:items-center lg:justify-between">
 
-          <span>Maheen Zuhra.</span>
+          <span>Maheen Zuhra</span>
 
           <span>
-            © {new Date().getFullYear()}  All rights reserved.
+            © {new Date().getFullYear()} All rights reserved.
           </span>
 
         </div>

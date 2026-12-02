@@ -6,7 +6,6 @@ import { navLinks } from "@/lib/constants/nav";
 import { Button } from "@/components/shared/Button";
 import { MobileNav } from "@/components/layout/MobileNav";
 import { Logo } from "@/components/layout/Logo";
-import { site } from "@/lib/constants/site";
 
 /**
  * Transparent at the top, blurred with a hairline border once the page
@@ -16,9 +15,7 @@ import { site } from "@/lib/constants/site";
 export function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [activeId, setActiveId] = useState<string | null>(null);
- const whatsappHref = `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(
-    "Hi Maheen, I found your portfolio and would love to connect.",
-  )}`;
+
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
     onScroll();
@@ -47,13 +44,7 @@ export function Header() {
   }, []);
 
   return (
-    // <header
-    //   className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ease-out ${
-    //     scrolled
-    //       ? "border-b border-border bg-bg/70 backdrop-blur-md"
-    //       : "border-b border-transparent bg-transparent"
-    //   }`}
-    // >
+ 
 <header
   className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ease-out ${
     scrolled
@@ -88,12 +79,11 @@ export function Header() {
 
         <div className="hidden md:block">
           <Button
-            href={whatsappHref}
+            href="#contact"
             variant="secondary"
-            external
             className="!w-auto !px-6 !py-2.5 !text-[14px]"
           >
-            WhatsApp Me
+           Hire Me
           </Button>
         </div>
 

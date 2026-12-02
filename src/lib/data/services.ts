@@ -1,32 +1,27 @@
 export interface Service {
   title: string;
   description: string;
-  startingPrice: string;
 }
 
 export const services: Service[] = [
   {
-    title: "Business Website",
+    title: "Web Apps & SaaS MVPs",
     description:
-      "A professional website that shows your business online and makes it easy for customers to call or WhatsApp you.",
-    startingPrice: "15,000",
+      "Custom web apps with secure login, user roles, dashboards and APIs, built with React, Next.js, Node.js and MongoDB or PostgreSQL.",
   },
   {
-    title: "Online Store",
+    title: "E-commerce Stores",
     description:
-      "Sell your products online with a clean store, product pages, and simple order management.",
-    startingPrice: "30,000",
+      "Online stores with product pages, cart, checkout and an admin panel to manage products. Custom-built or on Shopify.",
   },
   {
-    title: "Booking & Ordering System",
+    title: "Dashboards & Booking Systems",
     description:
-      "Let customers book appointments, reserve tables, or place orders online, with a dashboard for you to manage everything.",
-    startingPrice: "40,000",
+      "Admin panels, inventory tools and appointment or order systems that let you manage everything in one place.",
   },
   {
-    title: "Website Redesign",
+    title: "Business Websites & Redesigns",
     description:
-      "Already have a slow or outdated website? I&apos;ll make it fast, mobile-friendly, and easy for customers to contact you.",
-    startingPrice: "10,000",
+      "Fast, mobile-friendly websites and landing pages, or a redesign of an old one, in React, Next.js or WordPress.",
   },
 ];
