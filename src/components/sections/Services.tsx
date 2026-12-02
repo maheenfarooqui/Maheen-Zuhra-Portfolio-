@@ -19,7 +19,7 @@ export function Services() {
                   What I Can Build For You
                 </h2>
                 <p className="mt-5 max-w-[52ch] text-[16px] leading-[1.6] text-text-secondary lg:text-[18px]">
-                  Tell me about your project, and I'll help you build it: from
+                 Tell me about your project, and I&apos;ll help you build it: from
                   an online store or a business dashboard to a full web app,
                   with clear scope and honest timelines.
                 </p>
