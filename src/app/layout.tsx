@@ -6,6 +6,7 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { PersonJsonLd } from "@/components/seo/PersonJsonLd";
 import { BackgroundEffects } from "@/components/shared/BackgroundEffects";
+import { Preloader } from "@/components/shared/Preloader";
 
 import "./globals.css";
 
@@ -46,6 +47,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${spaceGrotesk.variable} ${inter.variable}`}>
       <body className="bg-bg font-body text-text-primary antialiased">
+        <Preloader />
         <PersonJsonLd />
         <LenisProvider>
           <BackgroundEffects />

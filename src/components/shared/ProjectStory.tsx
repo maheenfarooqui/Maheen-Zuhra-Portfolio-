@@ -21,7 +21,7 @@ export function ProjectStory({ project, index }: ProjectStoryProps) {
             alt={project.alt}
             fill
             scrollTrigger
-            sizes="90vw"
+            sizes="(min-width: 1280px) 1200px, 90vw"
             containerClassName="aspect-[21/9] w-full rounded-md"
             imageClassName="transition-transform duration-500 ease-out group-hover:scale-[1.03]"
           />
@@ -58,6 +58,10 @@ export function ProjectStory({ project, index }: ProjectStoryProps) {
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">
               <Button href={project.liveUrl} variant="primary" external>
                 Live Demo
+              </Button>
+              <Button href={project.githubUrl} variant="secondary" external>
+               
+                GitHub
               </Button>
             </div>
           </Reveal>

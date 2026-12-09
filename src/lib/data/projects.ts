@@ -8,6 +8,7 @@ export interface Project {
   tech: string[];
   result: string;
   liveUrl: string;
+  githubUrl: string;
   image: string;
   alt: string;
 }
@@ -40,6 +41,7 @@ export const projects: Project[] = [
     ],
 
     liveUrl: "https://al-nahal.vercel.app/",
+    githubUrl: "https://github.com/maheenfarooqui/AL-NAHAL", // TODO: add GitHub repo link
 
     image: "/images/projects/al-nahal.png",
 
@@ -71,6 +73,7 @@ export const projects: Project[] = [
     ],
 
     liveUrl: "https://inventory-warehouse-system.vercel.app/",
+    githubUrl: "https://github.com/maheenfarooqui/inventory-warehouse-system", // TODO: add GitHub repo link
 
     image: "/images/projects/inventory.png",
 
@@ -94,6 +97,7 @@ export const projects: Project[] = [
     tech: ["React", "Node.js", "Express", "MongoDB", "JWT", "bcrypt"],
 
     liveUrl: "https://appointment-clinic-demo-system.vercel.app/",
+    githubUrl: "https://github.com/maheenfarooqui/appointment-clinic-demo-system", // TODO: add GitHub repo link
 
     image: "/images/projects/clinic.png",
 
@@ -116,6 +120,7 @@ export const projects: Project[] = [
     tech: ["React", "Vite", "Tailwind CSS", "JavaScript", "Lucide React"],
 
     liveUrl: "https://siddiquiconsultant.netlify.app/",
+    githubUrl: "https://github.com/maheenfarooqui/Siidiqui-Consultant", // TODO: add GitHub repo link
 
     image: "/images/projects/siddiquiconsultant.png",
 
@@ -139,6 +144,7 @@ export const projects: Project[] = [
     tech: ["React", "Tailwind CSS"],
 
     liveUrl: "https://gym-demo-sigma-lime.vercel.app/",
+    githubUrl: "https://github.com/maheenfarooqui/Gym-Demo", // TODO: add GitHub repo link
 
     image: "/images/projects/gym.png",
 
@@ -162,55 +168,11 @@ export const projects: Project[] = [
     tech: ["React", "Vite", "Tailwind CSS", "Firebase", "Lucide React"],
 
     liveUrl: "https://bitereserve.netlify.app/",
+    githubUrl: "https://github.com/maheenfarooqui/Bite-Reserve", // TODO: add GitHub repo link
 
     image: "/images/projects/bitereserve.png",
 
     alt: "Bite Reserve restaurant management dashboard displayed on a laptop.",
   },
-  {
-    name: "Nex Mart",
-    slug: "Nex Mart",
 
-    summary: "Online Store for Small Sellers",
-    for: "Small sellers who currently sell only through Instagram or DMs",
-    problem:
-      "Products, prices, and orders get lost in DMs, and customers have no simple way to browse and buy.",
-
-    solution:
-      "Built an online store where sellers can create an account, upload products with images, and manage their listings, while customers can easily browse and buy.",
-
-    result:
-      "Sellers get a proper online shop instead of managing everything in chat messages.",
-
-    tech: ["React", "Vite", "Tailwind CSS", "Firebase", "Lucide React"],
-
-    liveUrl: "https://nextgenmart.netlify.app/",
-
-    image: "/images/projects/nexmart.png",
-
-    alt: "Nex Mart marketplace homepage displayed on a laptop screen.",
-  },
-  {
-    name: "Digital Wedding Card",
-    slug: "digital-wedding-card",
-
-    summary: "Online Invitation for Weddings and Events",
-    for: "Families and couples planning a wedding or event",
-    problem:
-      "Printed cards are costly and can't be updated, and guests keep asking for the date, venue, and directions.",
-
-    solution:
-      "Designed a beautiful digital invitation that opens on any phone and shares all the details in one place, including the event schedule and venue location, and is easy to share on WhatsApp.",
-
-    result:
-      "Guests get everything in one link, and the family saves on printing and repeated phone calls.",
-
-    tech: ["React", "Tailwind CSS"],
-
-    liveUrl: "https://wedding-card-orpin.vercel.app/",
-
-    image: "/images/projects/weding.png",
-
-    alt: "Digital wedding invitation displayed on a phone and laptop.",
-  },
 ];

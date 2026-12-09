@@ -32,3 +32,30 @@ html::-webkit-scrollbar {
     scroll-behavior: auto;
   }
 }
+
+/* Background particles — compositor-only (transform/opacity). */
+@keyframes particle-drift {
+  0%, 100% { transform: translate(0, 0); opacity: 0.15; }
+  33% { transform: translate(-8px, -12px); opacity: 0.45; }
+  66% { transform: translate(6px, 10px); opacity: 0.2; }
+}
+.bg-particle {
+  animation: particle-drift 20s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* Preloader logo pulse */
+@keyframes preloader-pulse {
+  0%, 100% { opacity: 0.5; transform: scale(0.96); }
+  50% { opacity: 1; transform: scale(1); }
+}
+.preloader-logo {
+  animation: preloader-pulse 1.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bg-particle,
+  .preloader-logo {
+    animation: none;
+  }
+}

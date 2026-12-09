@@ -2,7 +2,6 @@
 
 import { RevealText } from "@/components/shared/RevealText";
 import { FadeIn } from "@/components/shared/FadeIn";
-import { BackgroundWords } from "@/components/shared/BackgroundWords";
 import { Button } from "@/components/shared/Button";
 
 
@@ -12,7 +11,6 @@ export function Hero() {
       aria-label="Introduction"
       className="relative flex min-h-screen w-full flex-col items-center justify-center overflow-hidden bg-transparent pt-20"
     >
-      <BackgroundWords />
 
       <div className="relative z-10 mx-auto flex w-full max-w-[900px] flex-col items-center px-6 text-center mt-10">
         <FadeIn delay={0}>
