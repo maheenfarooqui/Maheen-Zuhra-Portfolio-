@@ -43,7 +43,7 @@ export const projects: Project[] = [
     liveUrl: "https://al-nahal.vercel.app/",
     githubUrl: "https://github.com/maheenfarooqui/AL-NAHAL", // TODO: add GitHub repo link
 
-    image: "/images/projects/al-nahal.png",
+    image: "/images/projects/al-nahal.webp",
 
     alt: "Al-Nahal Honey online store homepage displayed on a laptop.",
   },
@@ -75,7 +75,7 @@ export const projects: Project[] = [
     liveUrl: "https://inventory-warehouse-system.vercel.app/",
     githubUrl: "https://github.com/maheenfarooqui/inventory-warehouse-system", // TODO: add GitHub repo link
 
-    image: "/images/projects/inventory.png",
+    image: "/images/projects/inventory.webp",
 
     alt: "Inventory and warehouse management dashboard displayed on a laptop.",
   },
@@ -99,7 +99,7 @@ export const projects: Project[] = [
     liveUrl: "https://appointment-clinic-demo-system.vercel.app/",
     githubUrl: "https://github.com/maheenfarooqui/appointment-clinic-demo-system", // TODO: add GitHub repo link
 
-    image: "/images/projects/clinic.png",
+    image: "/images/projects/clinic.webp",
 
     alt: "Clinic appointment system dashboard displayed on a laptop.",
   },
@@ -122,7 +122,7 @@ export const projects: Project[] = [
     liveUrl: "https://siddiquiconsultant.netlify.app/",
     githubUrl: "https://github.com/maheenfarooqui/Siidiqui-Consultant", // TODO: add GitHub repo link
 
-    image: "/images/projects/siddiquiconsultant.png",
+    image: "/images/projects/siddiquiconsultant.webp",
 
     alt: "Siddiqui Consultant website homepage displayed on a laptop.",
   },
@@ -146,7 +146,7 @@ export const projects: Project[] = [
     liveUrl: "https://gym-demo-sigma-lime.vercel.app/",
     githubUrl: "https://github.com/maheenfarooqui/Gym-Demo", // TODO: add GitHub repo link
 
-    image: "/images/projects/gym.png",
+    image: "/images/projects/gym.webp",
 
     alt: "Gym website homepage displayed on a laptop.",
   },
@@ -170,7 +170,7 @@ export const projects: Project[] = [
     liveUrl: "https://bitereserve.netlify.app/",
     githubUrl: "https://github.com/maheenfarooqui/Bite-Reserve", // TODO: add GitHub repo link
 
-    image: "/images/projects/bitereserve.png",
+    image: "/images/projects/bitereserve.webp",
 
     alt: "Bite Reserve restaurant management dashboard displayed on a laptop.",
   },

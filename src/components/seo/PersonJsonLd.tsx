@@ -12,7 +12,7 @@ export function PersonJsonLd() {
     name: site.name,
     url: site.url,
     email: site.email,
-    jobTitle: "Frontend Engineer",
+    jobTitle: "Full-Stack Developer",
     sameAs: [site.github, site.linkedin],
   };
 

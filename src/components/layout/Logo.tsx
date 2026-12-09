@@ -65,8 +65,8 @@ export function Logo() {
          <Image 
   src="/images/logo.png" 
   alt="Maheen Zuhra" 
-  width={122} 
-  height={33} 
+  width={500}
+  height={500}
   priority
   className="h-auto w-[90px] md:w-[122px]"
 />

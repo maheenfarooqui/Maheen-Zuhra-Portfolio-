@@ -1,9 +1,9 @@
 export const site = {
   name: "Maheen Zuhra",
-  title: "Maheen Zuhra | Website Developer for Small Businesses",
+  title: "Maheen Zuhra | Full-Stack Developer | AI-Accelerated Development for Faster Delivery",
   description:
-    "I build fast, mobile-friendly websites and online stores for clinics, restaurants, and small businesses. Contact me on WhatsApp.",
-  url: "https://maheen-zuhra-portfolio.vercel.app/",
+    "I help founders and small brands launch e-commerce stores, dashboards and MVPs. I use AI tools to speed up delivery without cutting quality. Open to remote full-stack roles and freelance projects.",
+  url: "https://maheen-zuhra-portfolio.vercel.app",
   email: "maheenzuhra@gmail.com",
   phoneDisplay: "+92 311 2277854",
   /** Digits only (E.164, no "+"), as required by the wa.me link format. */
