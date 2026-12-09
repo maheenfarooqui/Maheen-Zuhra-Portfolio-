@@ -47,6 +47,46 @@ export const projects: Project[] = [
 
     alt: "Al-Nahal Honey online store homepage displayed on a laptop.",
   },
+
+{
+  name: "Sahulat",
+  slug: "sahulat",
+
+  summary: "Full-Stack Everyday Services Booking & Management Platform",
+
+  for: "Households, service providers, and marketplace administrators",
+
+  problem:
+    "Finding and managing everyday services such as home maintenance and health appointments through phone calls and messages can be time-consuming, difficult to track, and unreliable.",
+
+  solution:
+    "Developed a full-stack services marketplace where customers can book and track services, providers can manage jobs, and admins can oversee the platform. Implemented role-based authentication, provider verification, real-time booking updates using Socket.IO, notifications, and a simulated wallet payment system.",
+
+  result:
+    "A centralized platform that simplifies service bookings, improves communication between customers and providers, enables real-time job tracking, and gives administrators better control over marketplace operations.",
+
+  tech: [
+    "React",
+    "Vite",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Mongoose",
+    "Socket.IO",
+    "JWT",
+    "Bcrypt",
+    "Multer"
+  ],
+
+  liveUrl: "https://sahalut-io.vercel.app/",
+  githubUrl: "https://github.com/maheenfarooqui/sahalut.io",
+
+  image: "/images/projects/sahulat.png",
+
+  alt: "Sahulat services marketplace with customer booking and admin dashboard."
+},
+
   {
     name: "Inventory & Warehouse System",
     slug: "inventory-warehouse-system",
