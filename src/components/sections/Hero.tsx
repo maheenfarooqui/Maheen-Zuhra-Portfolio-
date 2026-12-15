@@ -14,7 +14,11 @@ export function Hero() {
 
       <div className="relative z-10 mx-auto flex w-full max-w-[900px] flex-col items-center px-6 text-center mt-10">
         <FadeIn delay={0}>
-  <span className="text-[13px] font-medium uppercase tracking-[0.08em] text-text-tertiary">
+  <span className="inline-flex items-center gap-2.5 text-[13px] font-medium uppercase tracking-[0.08em] text-text-tertiary">
+  <span
+    aria-hidden="true"
+    className="h-[7px] w-[7px] shrink-0 rounded-full bg-accent"
+  />
   Open to remote roles & freelance projects
 </span>
         </FadeIn>

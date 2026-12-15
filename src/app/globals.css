@@ -4,6 +4,11 @@
 
 :root {
   color-scheme: dark;
+  --accent: #D9A441;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 30%, transparent);
 }
 
 html,
@@ -44,6 +49,68 @@ html::-webkit-scrollbar {
   will-change: transform, opacity;
 }
 
+/* Amber light travelling around secondary (outlined) buttons.
+   The glow sits on the parent so the ring's mask doesn't clip it. */
+@property --light-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+@keyframes border-light {
+  to { --light-angle: 360deg; }
+}
+.border-light {
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  pointer-events: none;
+  filter: drop-shadow(0 0 4px var(--accent));
+}
+.border-light::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  background: conic-gradient(
+    from var(--light-angle),
+    transparent 0 65%,
+    var(--accent) 92%,
+    transparent 100%
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  animation: border-light 3.5s linear infinite;
+}
+
+/* Glass shine sweeping across primary (white) buttons, then pausing.
+   Tinted with the accent because a white shine is invisible on white. */
+@keyframes glass-shine {
+  0% { transform: translateX(-100%); }
+  55%, 100% { transform: translateX(100%); }
+}
+.glass-shine {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.glass-shine::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 25%,
+    color-mix(in srgb, var(--accent) 45%, transparent) 50%,
+    transparent 75%
+  );
+  transform: translateX(-100%);
+  animation: glass-shine 3.5s ease-in-out infinite;
+}
+
 /* Preloader logo pulse */
 @keyframes preloader-pulse {
   0%, 100% { opacity: 0.5; transform: scale(0.96); }
@@ -57,5 +124,9 @@ html::-webkit-scrollbar {
   .bg-particle,
   .preloader-logo {
     animation: none;
+  }
+  .border-light,
+  .glass-shine {
+    display: none;
   }
 }

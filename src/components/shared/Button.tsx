@@ -14,9 +14,9 @@ const base =
   "inline-flex w-full items-center justify-center gap-2 rounded-md px-8 py-4 text-[15px] font-medium tracking-[0.01em] transition-all duration-150 ease-out focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-4 focus-visible:outline-text-primary sm:w-auto";
 
 const variants = {
-  primary: "bg-text-primary text-bg hover:bg-[#EAEAEA] active:scale-[0.98]",
+  primary: "relative bg-text-primary text-bg hover:bg-[#EAEAEA] active:scale-[0.98]",
   secondary:
-    "border border-border text-text-primary hover:border-border-strong hover:bg-bg-hover",
+    "relative border border-border text-text-primary hover:border-accent hover:bg-bg-hover",
 };
 
 /**
@@ -39,6 +39,10 @@ export function Button({
       rel={external ? "noopener noreferrer" : undefined}
       className={`${base} ${variants[variant]} ${className}`}
     >
+      <span
+        aria-hidden="true"
+        className={variant === "primary" ? "glass-shine" : "border-light"}
+      />
       {children}
     </Link>
   );

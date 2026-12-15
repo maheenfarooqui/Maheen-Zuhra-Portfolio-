@@ -19,6 +19,9 @@ const config: Config = {
           DEFAULT: "#1F1F1F",
           strong: "#2A2A2A",
         },
+        // color-mix keeps opacity modifiers (e.g. text-accent/60) working with the variable.
+        accent:
+          "color-mix(in srgb, var(--accent) calc(<alpha-value> * 100%), transparent)",
       },
       borderRadius: {
         sm: "4px",

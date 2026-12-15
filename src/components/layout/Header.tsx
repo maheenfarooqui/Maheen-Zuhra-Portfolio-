@@ -70,7 +70,7 @@ export function Header() {
               {activeId === link.sectionId && (
                 <span
                   aria-hidden="true"
-                  className="absolute -bottom-1.5 left-0 h-px w-full bg-text-primary"
+                  className="absolute -bottom-1.5 left-0 h-px w-full bg-accent"
                 />
               )}
             </Link>
@@ -83,7 +83,7 @@ export function Header() {
             variant="secondary"
             className="!w-auto !px-6 !py-2.5 !text-[14px]"
           >
-           Hire Me
+            Hire Me
           </Button>
         </div>
 

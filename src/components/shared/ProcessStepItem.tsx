@@ -21,7 +21,7 @@ export function ProcessStepItem({ step, index }: ProcessStepProps) {
       {/* Marker dot, sits on the timeline track */}
       <span
         aria-hidden="true"
-        className="absolute left-6 top-2 h-2.5 w-2.5 -translate-x-1/2 rounded-full bg-text-primary lg:left-1/2"
+        className="absolute left-6 top-2 h-2.5 w-2.5 -translate-x-1/2 rounded-full bg-accent lg:left-1/2"
       />
 
       <div
@@ -30,7 +30,7 @@ export function ProcessStepItem({ step, index }: ProcessStepProps) {
         }
       >
         <Reveal>
-          <span className="font-heading text-[56px] font-medium leading-none text-text-tertiary/30 lg:text-[64px]">
+          <span className="font-heading text-[56px] font-medium leading-none text-accent/60 lg:text-[64px]">
             {number}
           </span>
           <h3 className="mt-4 font-heading text-[26px] font-medium leading-[1.2] tracking-[-0.01em] text-text-primary lg:text-[28px]">

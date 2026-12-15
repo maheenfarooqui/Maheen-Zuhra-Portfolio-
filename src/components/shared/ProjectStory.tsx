@@ -35,7 +35,7 @@ export function ProjectStory({ project, index }: ProjectStoryProps) {
       <div className="mt-10 grid grid-cols-1 gap-10 lg:mt-12 lg:grid-cols-12 lg:gap-8">
         <div className="lg:col-span-5">
           <Reveal className="lg:sticky lg:top-32">
-            <span className="font-heading text-[56px] font-medium leading-none text-text-tertiary/30 lg:text-[72px]">
+            <span className="font-heading text-[56px] font-medium leading-none text-accent/60 lg:text-[72px]">
               {number}
             </span>
 
@@ -48,7 +48,7 @@ export function ProjectStory({ project, index }: ProjectStoryProps) {
             </p>
 
             <p className="mt-3 max-w-[42ch] text-[16px] leading-[1.6] text-text-secondary">
-              <span className="text-[13px] font-medium uppercase tracking-[0.08em] text-text-tertiary">
+              <span className="text-[13px] font-medium uppercase tracking-[0.08em] text-accent">
                 Who It&apos;s for
               </span>
               <br />
@@ -71,7 +71,7 @@ export function ProjectStory({ project, index }: ProjectStoryProps) {
           <Reveal>
             <dl className="space-y-6">
               <div>
-                <dt className="text-[13px] font-medium uppercase tracking-[0.08em] text-text-tertiary">
+                <dt className="text-[13px] font-medium uppercase tracking-[0.08em] text-accent">
                   Problem
                 </dt>
                 <dd className="mt-2 max-w-[52ch] text-[15px] leading-[1.7] text-text-secondary">
@@ -79,7 +79,7 @@ export function ProjectStory({ project, index }: ProjectStoryProps) {
                 </dd>
               </div>
               <div>
-                <dt className="text-[13px] font-medium uppercase tracking-[0.08em] text-text-tertiary">
+                <dt className="text-[13px] font-medium uppercase tracking-[0.08em] text-accent">
                   What I did
                 </dt>
                 <dd className="mt-2 max-w-[52ch] text-[15px] leading-[1.7] text-text-secondary">
@@ -87,7 +87,7 @@ export function ProjectStory({ project, index }: ProjectStoryProps) {
                 </dd>
               </div>
               <div>
-                <dt className="text-[13px] font-medium uppercase tracking-[0.08em] text-text-tertiary">
+                <dt className="text-[13px] font-medium uppercase tracking-[0.08em] text-accent">
                   The Result
                 </dt>
                 <dd className="mt-2 max-w-[52ch] text-[15px] leading-[1.7] text-text-secondary">
@@ -96,7 +96,7 @@ export function ProjectStory({ project, index }: ProjectStoryProps) {
               </div>
 
               <div>
-                <dt className="text-[13px] font-medium uppercase tracking-[0.08em] text-text-tertiary">
+                <dt className="text-[13px] font-medium uppercase tracking-[0.08em] text-accent">
                   Built With
                 </dt>
                 <dd className="mt-4">

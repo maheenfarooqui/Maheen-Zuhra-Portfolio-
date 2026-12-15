@@ -48,7 +48,7 @@ export function Footer() {
 
               <span
                 aria-hidden
-                className="absolute -bottom-1 left-0 h-px w-0 bg-text-primary transition-all duration-300 group-hover:w-full"
+                className="absolute -bottom-1 left-0 h-px w-0 bg-accent transition-all duration-300 group-hover:w-full"
               />
             </a>
           ))}
